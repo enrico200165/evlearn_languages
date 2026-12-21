@@ -1,0 +1,1019 @@
+{"ja": "自由", "en": "free", "pos": "adj", "sense": "unconstrained", "it": ["libero", "brado"]}
+{"ja": "猫", "en": "cat", "pos": "noun", "sense": "domestic species", "it": ["gatto", "gatta", "micio", "micia"]}
+{"ja": "猫", "en": "cat", "pos": "noun", "sense": "member of the family Felidae", "it": ["felino", "felina"]}
+{"ja": "言葉", "en": "word", "pos": "noun", "sense": "unit of language", "it": ["parola", "vocabolo", "termine"]}
+{"ja": "単語", "en": "word", "pos": "noun", "sense": "unit of language", "it": ["parola", "vocabolo", "termine"]}
+{"ja": "語", "en": "word", "pos": "noun", "sense": "unit of language", "it": ["parola", "vocabolo", "termine"]}
+{"ja": "日", "en": "day", "pos": "noun", "sense": "period of 24 hours", "it": ["giorno"]}
+{"ja": "一日", "en": "day", "pos": "noun", "sense": "period of 24 hours", "it": ["giorno"]}
+{"ja": "名詞", "en": "noun", "pos": "noun", "sense": "grammatical category (narrow sense)", "it": ["sostantivo", "nome sostantivo"]}
+{"ja": "時", "en": "hour", "pos": "noun", "sense": "time period of sixty minutes", "it": ["ora"]}
+{"ja": "時間", "en": "hour", "pos": "noun", "sense": "time period of sixty minutes", "it": ["ora"]}
+{"ja": "職業", "en": "craft", "pos": "noun", "sense": "skill in one's work", "it": ["abilità"]}
+{"ja": "商品", "en": "merchandise", "pos": "noun", "sense": "goods offered for sale", "it": ["merce", "mercanzia"]}
+{"ja": "品", "en": "merchandise", "pos": "noun", "sense": "goods offered for sale", "it": ["merce", "mercanzia"]}
+{"ja": "商品", "en": "product", "pos": "noun", "sense": "commodity for sale", "it": ["prodotto"]}
+{"ja": "製品", "en": "product", "pos": "noun", "sense": "commodity for sale", "it": ["prodotto"]}
+{"ja": "頭", "en": "head", "pos": "noun", "sense": "part of the body", "it": ["testa", "capo"]}
+{"ja": "週", "en": "week", "pos": "noun", "sense": "period of seven days", "it": ["settimana"]}
+{"ja": "週間", "en": "week", "pos": "noun", "sense": "period of seven days", "it": ["settimana"]}
+{"ja": "骨", "en": "bone", "pos": "noun", "sense": "material", "it": ["osso"]}
+{"ja": "骨", "en": "bone", "pos": "noun", "sense": "component of a skeleton", "it": ["osso"]}
+{"ja": "今日", "en": "today", "pos": "noun", "sense": "today (noun)", "it": ["oggi"]}
+{"ja": "その", "en": "the", "pos": "article", "sense": "article", "it": ["il", "lo", "la", "l'", "i", "gli", "le"]}
+{"ja": "正に", "en": "the", "pos": "article", "sense": "article", "it": ["il", "lo", "la", "l'", "i", "gli", "le"]}
+{"ja": "季節", "en": "season", "pos": "noun", "sense": "quarter of a year", "it": ["stagione"]}
+{"ja": "春", "en": "spring", "pos": "noun", "sense": "season between winter and summer in temperate climates", "it": ["primavera"]}
+{"ja": "塗る", "en": "color", "pos": "verb", "sense": "give something color", "it": ["colorare", "colorire"]}
+{"ja": "死ぬ", "en": "die", "pos": "verb", "sense": "to stop living", "it": ["morire", "crepare", "cadere"]}
+{"ja": "亡くなる", "en": "die", "pos": "verb", "sense": "to stop living", "it": ["morire", "crepare", "cadere"]}
+{"ja": "オレンジ", "en": "orange", "pos": "noun", "sense": "tree", "it": ["arancio"]}
+{"ja": "オレンジ", "en": "orange", "pos": "noun", "sense": "fruit", "it": ["arancia", "arancio"]}
+{"ja": "星", "en": "star", "pos": "noun", "sense": "a celestial body appearing as a point of light on the clear night sky, whose position is relatively fixed with respect to each other", "it": ["stella", "astro"]}
+{"ja": "缶", "en": "can", "pos": "noun", "sense": "a more or less cylindrical vessel for liquids", "it": ["lattina"]}
+{"ja": "番", "en": "number", "pos": "noun", "sense": "used to show the rank of something in a list or sequence", "it": ["numero"]}
+{"ja": "数", "en": "number", "pos": "noun", "sense": "quantity", "it": ["numero", "quantità"]}
+{"ja": "の", "en": "one", "pos": "pron", "sense": "impersonal pronoun; one thing or person", "it": ["uno", "una"]}
+{"ja": "年", "en": "year", "pos": "noun", "sense": "time it takes for the Earth to complete one revolution around the Sun", "it": ["anno"]}
+{"ja": "男性", "en": "man", "pos": "noun", "sense": "adult male human", "it": ["uomo"]}
+{"ja": "男", "en": "man", "pos": "noun", "sense": "adult male human", "it": ["uomo"]}
+{"ja": "れる", "en": "be", "pos": "verb", "sense": "auxiliary: used to form the passive voice", "it": ["essere", "venire", "andare"]}
+{"ja": "られる", "en": "be", "pos": "verb", "sense": "auxiliary: used to form the passive voice", "it": ["essere", "venire", "andare"]}
+{"ja": "です", "en": "be", "pos": "verb", "sense": "used to indicate that the values on either side of an equation are the same", "it": ["essere uguale", "fare"]}
+{"ja": "だ", "en": "be", "pos": "verb", "sense": "used to indicate that the values on either side of an equation are the same", "it": ["essere uguale", "fare"]}
+{"ja": "です", "en": "be", "pos": "verb", "sense": "used to indicate that the subject plays the role of the predicate nominal", "it": ["essere"]}
+{"ja": "だ", "en": "be", "pos": "verb", "sense": "used to indicate that the subject plays the role of the predicate nominal", "it": ["essere"]}
+{"ja": "性", "en": "-ity", "pos": "suffix", "sense": "Used to form nouns from adjectives.", "it": ["-ità"]}
+{"ja": "兆", "en": "trillion", "pos": "num", "sense": "a million million, 1012 — see also billion", "it": ["bilione"]}
+{"ja": "株", "en": "stock", "pos": "noun", "sense": "finance: capital raised by a company", "it": ["azione"]}
+{"ja": "株式", "en": "stock", "pos": "noun", "sense": "finance: capital raised by a company", "it": ["azione"]}
+{"ja": "最も", "en": "most", "pos": "adv", "sense": "forming the superlative", "it": ["il più"]}
+{"ja": "最", "en": "most", "pos": "adv", "sense": "forming the superlative", "it": ["il più"]}
+{"ja": "一番", "en": "most", "pos": "adv", "sense": "forming the superlative", "it": ["il più"]}
+{"ja": "戦争", "en": "war", "pos": "noun", "sense": "conflict involving organized use of arms", "it": ["guerra"]}
+{"ja": "戦", "en": "war", "pos": "noun", "sense": "conflict involving organized use of arms", "it": ["guerra"]}
+{"ja": "平和", "en": "peace", "pos": "noun", "sense": "state of mind", "it": ["pace"]}
+{"ja": "平和", "en": "peace", "pos": "noun", "sense": "state of being free from war", "it": ["pace"]}
+{"ja": "と", "en": "and", "pos": "conj", "sense": "used to connect two similar words, phrases, et cetera", "it": ["e", "ed"]}
+{"ja": "かつ", "en": "and", "pos": "conj", "sense": "used to connect two similar words, phrases, et cetera", "it": ["e", "ed"]}
+{"ja": "や", "en": "and", "pos": "conj", "sense": "used to connect two similar words, phrases, et cetera", "it": ["e", "ed"]}
+{"ja": "そして", "en": "and", "pos": "conj", "sense": "used to connect two similar words, phrases, et cetera", "it": ["e", "ed"]}
+{"ja": "及び", "en": "and", "pos": "conj", "sense": "used to connect two similar words, phrases, et cetera", "it": ["e", "ed"]}
+{"ja": "国", "en": "country", "pos": "noun", "sense": "region of land", "it": ["Paese", "paese", "Stato", "stato"]}
+{"ja": "国家", "en": "country", "pos": "noun", "sense": "region of land", "it": ["Paese", "paese", "Stato", "stato"]}
+{"ja": "フランス", "en": "France", "pos": "name", "sense": "country", "it": ["Francia"]}
+{"ja": "イスラエル", "en": "Israel", "pos": "name", "sense": "the state", "it": ["Israele"]}
+{"ja": "イスラエル", "en": "Israel", "pos": "name", "sense": "Biblical: name given to Jacob", "it": ["Israele"]}
+{"ja": "林檎", "en": "apple", "pos": "noun", "sense": "fruit of Malus domestica", "it": ["mela", "pomo"]}
+{"ja": "開ける", "en": "open", "pos": "verb", "sense": "to make something accessible", "it": ["aprire", "schiudere", "dischiudere"]}
+{"ja": "開く", "en": "open", "pos": "verb", "sense": "to make something accessible", "it": ["aprire", "schiudere", "dischiudere"]}
+{"ja": "大人", "en": "big", "pos": "adj", "sense": "adult", "it": ["grande"]}
+{"ja": "成人", "en": "big", "pos": "adj", "sense": "adult", "it": ["grande"]}
+{"ja": "朝", "en": "morning", "pos": "noun", "sense": "part of the day between dawn and midday", "it": ["mattino", "mattina", "mattinata", "mane"]}
+{"ja": "午前", "en": "morning", "pos": "noun", "sense": "part of the day between dawn and midday", "it": ["mattino", "mattina", "mattinata", "mane"]}
+{"ja": "午前", "en": "morning", "pos": "noun", "sense": "the part of the day after midnight and before midday — see also AM", "it": ["mattina", "mattino", "mattinata", "mane"]}
+{"ja": "世界", "en": "world", "pos": "noun", "sense": "collective/subjective human experience", "it": ["mondo"]}
+{"ja": "世", "en": "world", "pos": "noun", "sense": "collective/subjective human experience", "it": ["mondo"]}
+{"ja": "世界", "en": "world", "pos": "noun", "sense": "inhabited planet", "it": ["mondo"]}
+{"ja": "取る", "en": "take", "pos": "verb", "sense": "to get into one's hands or control", "it": ["prendere"]}
+{"ja": "つかむ", "en": "take", "pos": "verb", "sense": "to get into one's hands or control", "it": ["prendere"]}
+{"ja": "取る", "en": "take", "pos": "verb", "sense": "to get into one's possession", "it": ["portare"]}
+{"ja": "運ぶ", "en": "take", "pos": "verb", "sense": "to carry", "it": ["portare"]}
+{"ja": "増える", "en": "increase", "pos": "verb", "sense": "become larger", "it": ["aumentare", "ingrossare", "crescere"]}
+{"ja": "会社", "en": "company", "pos": "noun", "sense": "in legal context, a corporation", "it": ["azienda", "impresa", "compagnia"]}
+{"ja": "企業", "en": "company", "pos": "noun", "sense": "in legal context, a corporation", "it": ["azienda", "impresa", "compagnia"]}
+{"ja": "予想", "en": "forecast", "pos": "noun", "sense": "estimation of future condition", "it": ["previsione"]}
+{"ja": "ネットワーク", "en": "network", "pos": "noun", "sense": "interconnected group or system", "it": ["rete"]}
+{"ja": "網", "en": "network", "pos": "noun", "sense": "interconnected group or system", "it": ["rete"]}
+{"ja": "働く", "en": "work", "pos": "verb", "sense": "intransitive: to do a specific task", "it": ["lavorare"]}
+{"ja": "時間", "en": "time", "pos": "noun", "sense": "inevitable passing of events", "it": ["tempo"]}
+{"ja": "時代", "en": "time", "pos": "noun", "sense": "extended period of time, defined or undefined: age, era, etc. — see also era, epoch", "it": ["tempo"]}
+{"ja": "新しい", "en": "new", "pos": "adj", "sense": "recently made or created", "it": ["nuovo"]}
+{"ja": "新", "en": "new", "pos": "adj", "sense": "recently made or created", "it": ["nuovo"]}
+{"ja": "ガス", "en": "gas", "pos": "noun", "sense": "(uncountable, chemistry) state of matter", "it": ["gas"]}
+{"ja": "ガス", "en": "gas", "pos": "noun", "sense": "(US) gas in digestion", "it": ["gas"]}
+{"ja": "翻訳", "en": "translation", "pos": "noun", "sense": "act of translating between languages", "it": ["traduzione"]}
+{"ja": "愛", "en": "love", "pos": "noun", "sense": "strong affection", "it": ["amore"]}
+{"ja": "愛情", "en": "love", "pos": "noun", "sense": "strong affection", "it": ["amore"]}
+{"ja": "特徴", "en": "feature", "pos": "noun", "sense": "important or main item", "it": ["caratteristica", "prestazione", "peculiarità", "proprietà", "attributo", "attrattiva", "numero"]}
+{"ja": "米国", "en": "United States", "pos": "name", "sense": "country in North America — see also United States of America", "it": ["Stati Uniti"]}
+{"ja": "アメリカ", "en": "United States", "pos": "name", "sense": "country in North America — see also United States of America", "it": ["Stati Uniti"]}
+{"ja": "米", "en": "United States", "pos": "name", "sense": "country in North America — see also United States of America", "it": ["Stati Uniti"]}
+{"ja": "草", "en": "LOL", "pos": "intj", "sense": "expression of laughter", "it": ["lol"]}
+{"ja": "取る", "en": "abstract", "pos": "verb", "sense": "to separate; to disengage", "it": ["rimuovere", "sottrarre", "estrarre"]}
+{"ja": "問う", "en": "accuse", "pos": "verb", "sense": "attribute blame to someone", "it": ["accusare"]}
+{"ja": "嵐", "en": "storm", "pos": "noun", "sense": "disturbed state of the atmosphere causing destructive or unpleasant weather", "it": ["tempesta", "bufera", "burrasca", "temporale"]}
+{"ja": "頼む", "en": "ask", "pos": "verb", "sense": "make a request", "it": ["chiedere", "domandare"]}
+{"ja": "陸軍", "en": "army", "pos": "noun", "sense": "military force concerned mainly with ground operations", "it": ["esercito"]}
+{"ja": "軍隊", "en": "army", "pos": "noun", "sense": "military force concerned mainly with ground operations", "it": ["esercito"]}
+{"ja": "勝つ", "en": "win", "pos": "verb", "sense": "transitive: achieve victory in", "it": ["vincere", "guadagnare"]}
+{"ja": "赤ちゃん", "en": "baby", "pos": "noun", "sense": "very young human being — see also child", "it": ["bambino", "bambina", "bimbo", "bimba", "bebè", "infante", "fanciullo"]}
+{"ja": "幼児", "en": "baby", "pos": "noun", "sense": "very young human being — see also child", "it": ["bambino", "bambina", "bimbo", "bimba", "bebè", "infante", "fanciullo"]}
+{"ja": "ベビー", "en": "baby", "pos": "noun", "sense": "very young human being — see also child", "it": ["bambino", "bambina", "bimbo", "bimba", "bebè", "infante", "fanciullo"]}
+{"ja": "はい", "en": "yes", "pos": "particle", "sense": "word used to indicate agreement or acceptance", "it": ["sì"]}
+{"ja": "ええ", "en": "yes", "pos": "particle", "sense": "word used to indicate agreement or acceptance", "it": ["sì"]}
+{"ja": "うん", "en": "yes", "pos": "particle", "sense": "word used to indicate agreement or acceptance", "it": ["sì"]}
+{"ja": "よし", "en": "yes", "pos": "intj", "sense": "expression of pleasure, joy or great excitement — see also yay, whoo, yippee", "it": ["sì"]}
+{"ja": "やる", "en": "fuck", "pos": "verb", "sense": "to have sexual intercourse—obscene or vulgar", "it": ["fottere", "scopare", "trombare", "chiavare", "sbattere", "bombare", "trapanare", "cavalcare", "montare", "ingroppare", "ficcare", "zappare", "ciulare"]}
+{"ja": "掘る", "en": "fuck", "pos": "verb", "sense": "to have sexual intercourse—obscene or vulgar", "it": ["fottere", "scopare", "trombare", "chiavare", "sbattere", "bombare", "trapanare", "cavalcare", "montare", "ingroppare", "ficcare", "zappare", "ciulare"]}
+{"ja": "一時", "en": "o'clock", "pos": "adv", "sense": "indication of time (the translations below are of \"one o’clock\")", "it": ["l'una", "l'una in punto", "l'una esatta"]}
+{"ja": "生み出す", "en": "create", "pos": "verb", "sense": "to put into existence", "it": ["creare"]}
+{"ja": "買う", "en": "buy", "pos": "verb", "sense": "to obtain something with money", "it": ["comprare", "comperare (desueto)", "acquistare"]}
+{"ja": "ここ", "en": "here", "pos": "adv", "sense": "in, on, or at this place", "it": ["qui", "qua"]}
+{"ja": "虎", "en": "tiger", "pos": "noun", "sense": "The mammal Panthera tigris", "it": ["tigre"]}
+{"ja": "イギリス", "en": "England", "pos": "name", "sense": "Kingdom in southeastern Britain, one of the constituent countries of the UK", "it": ["Inghilterra"]}
+{"ja": "英国", "en": "England", "pos": "name", "sense": "Kingdom in southeastern Britain, one of the constituent countries of the UK", "it": ["Inghilterra"]}
+{"ja": "小さい", "en": "small", "pos": "adj", "sense": "not large", "it": ["piccolo", "ristretto"]}
+{"ja": "小さな", "en": "small", "pos": "adj", "sense": "not large", "it": ["piccolo", "ristretto"]}
+{"ja": "狭い", "en": "small", "pos": "adj", "sense": "not large", "it": ["piccolo", "ristretto"]}
+{"ja": "トマト", "en": "tomato", "pos": "noun", "sense": "tomato plant", "it": ["pomodoro", "pomidoro", "pummarola", "pommarola", "tomato", "tomate", "tomata (Liguria)", "tomatica", "pomatica"]}
+{"ja": "トマト", "en": "tomato", "pos": "noun", "sense": "fruit", "it": ["pomodoro", "pomidoro", "pummarola", "pommarola", "tomato", "tomate", "tomata (Liguria)", "tomatica", "pomatica"]}
+{"ja": "日本", "en": "Japanese", "pos": "adj", "sense": "of or relating to Japan", "it": ["giapponese", "nipponico"]}
+{"ja": "日", "en": "Japanese", "pos": "adj", "sense": "of or relating to Japan", "it": ["giapponese", "nipponico"]}
+{"ja": "和", "en": "Japanese", "pos": "adj", "sense": "of or relating to Japan", "it": ["giapponese", "nipponico"]}
+{"ja": "ベンチ", "en": "bench", "pos": "noun", "sense": "long seat", "it": ["banco", "panca", "panchina"]}
+{"ja": "ベンチ", "en": "bench", "pos": "noun", "sense": "sports: where players sit when not playing", "it": ["pachina"]}
+{"ja": "黒人", "en": "black", "pos": "noun", "sense": "dark-skinned person — see also Negro", "it": ["nero", "nera"]}
+{"ja": "青い", "en": "blue", "pos": "adj", "sense": "blue-coloured — see also dark blue, light blue", "it": ["blu", "azzurro"]}
+{"ja": "青い", "en": "green", "pos": "adj", "sense": "having green as its colour", "it": ["verde"]}
+{"ja": "赤い", "en": "red", "pos": "adj", "sense": "having red as its colour", "it": ["rosso", "rubino"]}
+{"ja": "銀", "en": "silver", "pos": "noun", "sense": "metal", "it": ["argento"]}
+{"ja": "中国", "en": "Chinese", "pos": "adj", "sense": "of, from, or relating to China, its people, its culture, or its language", "it": ["cinese"]}
+{"ja": "中華", "en": "Chinese", "pos": "adj", "sense": "of, from, or relating to China, its people, its culture, or its language", "it": ["cinese"]}
+{"ja": "貴方", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "君", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "自分", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "僕", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "そちら", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "われ", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "てまえ", "en": "you", "pos": "pron", "sense": "subject pronoun: the person being addressed", "it": ["tu", "lei", "Lei", "Voi"]}
+{"ja": "まだ", "en": "yet", "pos": "adv", "sense": "thus far", "it": ["ancora", "già"]}
+{"ja": "書く", "en": "write", "pos": "verb", "sense": "to send a letter to", "it": ["scrivere a"]}
+{"ja": "絞る", "en": "wring", "pos": "verb", "sense": "to squeeze or twist (something moist) tightly so that liquid is forced out", "it": ["spremere"]}
+{"ja": "傷", "en": "wound", "pos": "noun", "sense": "injury", "it": ["lesione", "ferita", "piaga"]}
+{"ja": "怪我", "en": "wound", "pos": "noun", "sense": "injury", "it": ["lesione", "ferita", "piaga"]}
+{"ja": "女", "en": "woman", "pos": "noun", "sense": "adult female person", "it": ["donna"]}
+{"ja": "女性", "en": "woman", "pos": "noun", "sense": "adult female person", "it": ["donna"]}
+{"ja": "国王", "en": "king", "pos": "noun", "sense": "a male of a royal family who is the supreme ruler of his nation", "it": ["re"]}
+{"ja": "王", "en": "king", "pos": "noun", "sense": "a male of a royal family who is the supreme ruler of his nation", "it": ["re"]}
+{"ja": "見る", "en": "see", "pos": "verb", "sense": "perceive with the eyes", "it": ["vedere"]}
+{"ja": "マウス", "en": "mouse", "pos": "noun", "sense": "computing: input device", "it": ["mouse", "topo", "topino", "topolino"]}
+{"ja": "時代", "en": "age", "pos": "noun", "sense": "particular period of time in history", "it": ["età", "evo"]}
+{"ja": "寿命", "en": "age", "pos": "noun", "sense": "lifespan", "it": ["età"]}
+{"ja": "一生", "en": "age", "pos": "noun", "sense": "lifespan", "it": ["età"]}
+{"ja": "平日", "en": "weekday", "pos": "noun", "sense": "day of the week, excluding weekends", "it": ["giorno feriale"]}
+{"ja": "種", "en": "pip", "pos": "noun", "sense": "seed", "it": ["seme"]}
+{"ja": "人", "en": "person", "pos": "noun", "sense": "individual", "it": ["persona"]}
+{"ja": "者", "en": "person", "pos": "noun", "sense": "individual", "it": ["persona"]}
+{"ja": "方", "en": "person", "pos": "noun", "sense": "individual", "it": ["persona"]}
+{"ja": "人物", "en": "person", "pos": "noun", "sense": "individual", "it": ["persona"]}
+{"ja": "人間", "en": "person", "pos": "noun", "sense": "specifically a human being — see also human, human being, man", "it": ["persona"]}
+{"ja": "の", "en": "of", "pos": "prep", "sense": "containing, comprising or made from", "it": ["di"]}
+{"ja": "広場", "en": "square", "pos": "noun", "sense": "open space in a town", "it": ["piazza", "sagrato"]}
+{"ja": "情熱", "en": "zeal", "pos": "noun", "sense": "fervour or devotion", "it": ["zelo"]}
+{"ja": "指", "en": "toe", "pos": "noun", "sense": "1. each of the five digits on the end of the foot", "it": ["dito del piede", "dito", "alluce"]}
+{"ja": "です", "en": "it's", "pos": "contraction", "sense": "it is", "it": ["è"]}
+{"ja": "この", "en": "this", "pos": "det", "sense": "the (thing) here", "it": ["questo", "questa", "'sto", "'sta"]}
+{"ja": "様", "en": "dear", "pos": "adj", "sense": "formal way of addressing", "it": ["egregio", "gentile"]}
+{"ja": "へ", "en": "dear", "pos": "adj", "sense": "an informal way of addressing the recipient in a letter's opening line", "it": ["caro"]}
+{"ja": "今夜", "en": "tonight", "pos": "adv", "sense": "during today's nighttime", "it": ["stanotte"]}
+{"ja": "心", "en": "mind", "pos": "noun", "sense": "ability for rational thought", "it": ["mente"]}
+{"ja": "精神", "en": "mind", "pos": "noun", "sense": "ability for rational thought", "it": ["mente"]}
+{"ja": "万", "en": "myriad", "pos": "noun", "sense": "ten thousand — see also ten thousand", "it": ["miriade"]}
+{"ja": "に", "en": "to", "pos": "prep", "sense": "used to indicate ratios", "it": ["a", "per"]}
+{"ja": "へ", "en": "to", "pos": "prep", "sense": "used to indicate ratios", "it": ["a", "per"]}
+{"ja": "ボーイ", "en": "boy", "pos": "noun", "sense": "male servant", "it": ["ragazzo"]}
+{"ja": "女の子", "en": "girl", "pos": "noun", "sense": "young female person", "it": ["bambina", "ragazza"]}
+{"ja": "少女", "en": "girl", "pos": "noun", "sense": "young female person", "it": ["bambina", "ragazza"]}
+{"ja": "女子", "en": "girl", "pos": "noun", "sense": "young female person", "it": ["bambina", "ragazza"]}
+{"ja": "コンクリート", "en": "concrete", "pos": "noun", "sense": "building material", "it": ["calcestruzzo", "cemento", "beton"]}
+{"ja": "島", "en": "island", "pos": "noun", "sense": "area of land completely surrounded by water", "it": ["isola"]}
+{"ja": "種類", "en": "species", "pos": "noun", "sense": "group of plants or animals having similar appearance", "it": ["specie"]}
+{"ja": "鳥", "en": "bird", "pos": "noun", "sense": "animal", "it": ["uccello", "pennuto", "volatile"]}
+{"ja": "空気", "en": "air", "pos": "noun", "sense": "1. mixture of gases making up the atmosphere of the Earth", "it": ["aria"]}
+{"ja": "角", "en": "angle", "pos": "noun", "sense": "geometrical figure", "it": ["angolo"]}
+{"ja": "角度", "en": "angle", "pos": "noun", "sense": "geometrical figure", "it": ["angolo"]}
+{"ja": "立場", "en": "angle", "pos": "noun", "sense": "viewpoint", "it": ["punto di vista", "chiave di lettura"]}
+{"ja": "角度", "en": "angle", "pos": "noun", "sense": "viewpoint", "it": ["punto di vista", "chiave di lettura"]}
+{"ja": "答え", "en": "answer", "pos": "noun", "sense": "response", "it": ["risposta"]}
+{"ja": "回答", "en": "answer", "pos": "noun", "sense": "response", "it": ["risposta"]}
+{"ja": "議論", "en": "argument", "pos": "noun", "sense": "1. fact or statement used to support a proposition; a reason", "it": ["argomento"]}
+{"ja": "事故", "en": "accident", "pos": "noun", "sense": "unexpected event with negative consequences", "it": ["incidente", "accidente"]}
+{"ja": "北", "en": "north", "pos": "noun", "sense": "compass point", "it": ["nord", "settentrione", "mezzanotte"]}
+{"ja": "東", "en": "east", "pos": "noun", "sense": "compass point", "it": ["est", "oriente", "levante"]}
+{"ja": "南", "en": "south", "pos": "noun", "sense": "compass point", "it": ["sud", "mezzogiorno", "meridione"]}
+{"ja": "西", "en": "west", "pos": "noun", "sense": "compass point", "it": ["ovest", "occidente", "ponente"]}
+{"ja": "朝鮮", "en": "Korea", "pos": "name", "sense": "ancient country or both Koreas as a whole", "it": ["Corea"]}
+{"ja": "韓国", "en": "Korea", "pos": "name", "sense": "ancient country or both Koreas as a whole", "it": ["Corea"]}
+{"ja": "親", "en": "parent", "pos": "noun", "sense": "person from whom one is descended", "it": ["genitore", "genitrice"]}
+{"ja": "両親", "en": "parent", "pos": "noun", "sense": "person from whom one is descended", "it": ["genitore", "genitrice"]}
+{"ja": "兄弟", "en": "brother", "pos": "noun", "sense": "male sibling", "it": ["fratello"]}
+{"ja": "兄", "en": "brother", "pos": "noun", "sense": "male sibling", "it": ["fratello"]}
+{"ja": "弟", "en": "brother", "pos": "noun", "sense": "male sibling", "it": ["fratello"]}
+{"ja": "姉妹", "en": "sister", "pos": "noun", "sense": "woman or girl having the same parents", "it": ["sorella"]}
+{"ja": "姉", "en": "sister", "pos": "noun", "sense": "woman or girl having the same parents", "it": ["sorella"]}
+{"ja": "妹", "en": "sister", "pos": "noun", "sense": "woman or girl having the same parents", "it": ["sorella"]}
+{"ja": "子供", "en": "child", "pos": "noun", "sense": "a minor", "it": ["bambino", "bambina"]}
+{"ja": "子", "en": "child", "pos": "noun", "sense": "a minor", "it": ["bambino", "bambina"]}
+{"ja": "息子", "en": "son", "pos": "noun", "sense": "a male person in relation to his parents", "it": ["figlio"]}
+{"ja": "暑い", "en": "hot", "pos": "adj", "sense": "of the weather", "it": ["caldo", "fare caldo"]}
+{"ja": "温かい", "en": "warm", "pos": "adj", "sense": "having a temperature slightly higher than usual", "it": ["caldo"]}
+{"ja": "温かい", "en": "warm", "pos": "adj", "sense": "being something that causes warmth", "it": ["caldo", "caloroso", "cordiale"]}
+{"ja": "それ", "en": "that", "pos": "pron", "sense": "that thing", "it": ["quello", "quella"]}
+{"ja": "あれ", "en": "that", "pos": "pron", "sense": "that thing", "it": ["quello", "quella"]}
+{"ja": "指", "en": "finger", "pos": "noun", "sense": "(anatomy) extremity of the hand", "it": ["dito", "dita"]}
+{"ja": "男性", "en": "male", "pos": "noun", "sense": "human of masculine sex or gender", "it": ["maschio"]}
+{"ja": "女性", "en": "female", "pos": "noun", "sense": "one of the feminine sex or gender", "it": ["femmina"]}
+{"ja": "雌", "en": "female", "pos": "noun", "sense": "one of the feminine sex or gender", "it": ["femmina"]}
+{"ja": "クリーム", "en": "cream", "pos": "noun", "sense": "fatty part of milk", "it": ["panna"]}
+{"ja": "候補", "en": "candidate", "pos": "noun", "sense": "person running in an election", "it": ["candidato", "candidata"]}
+{"ja": "更新", "en": "update", "pos": "noun", "sense": "action of making something up to date", "it": ["aggiornamento", "attualizzazione"]}
+{"ja": "チェーン", "en": "chain", "pos": "noun", "sense": "series of interconnected rings or links", "it": ["catena"]}
+{"ja": "連続", "en": "chain", "pos": "noun", "sense": "series of interconnected things", "it": ["catena"]}
+{"ja": "馬鹿", "en": "silly", "pos": "adj", "sense": "foolish, showing a lack of good sense and wisdom", "it": ["sciocco"]}
+{"ja": "馬鹿", "en": "silly", "pos": "adj", "sense": "pejorative: simple, not intelligent, unrefined", "it": ["sciocco"]}
+{"ja": "阿呆", "en": "silly", "pos": "adj", "sense": "pejorative: simple, not intelligent, unrefined", "it": ["sciocco"]}
+{"ja": "おはよう", "en": "hello", "pos": "intj", "sense": "greeting", "it": ["ciao", "salve", "buongiorno", "saluti"]}
+{"ja": "十分", "en": "enough", "pos": "det", "sense": "sufficient", "it": ["abbastanza"]}
+{"ja": "足りる", "en": "enough", "pos": "det", "sense": "sufficient", "it": ["abbastanza"]}
+{"ja": "塔", "en": "tower", "pos": "noun", "sense": "tall, narrow structure", "it": ["torre"]}
+{"ja": "米", "en": "rice", "pos": "noun", "sense": "seeds used as food", "it": ["riso"]}
+{"ja": "卵", "en": "egg", "pos": "noun", "sense": "approximately spherical or ellipsoidal body produced by birds, insects, reptiles, and other animals, housing the embryo within a membrane or shell during its development", "it": ["uovo"]}
+{"ja": "運", "en": "luck", "pos": "noun", "sense": "something that happens to someone by chance", "it": ["fortuna"]}
+{"ja": "プリント", "en": "handout", "pos": "noun", "sense": "printed sheet given out free of charge (usually by hand) for a certain use", "it": ["scartoffia", "volantino"]}
+{"ja": "トイレ", "en": "toilet", "pos": "noun", "sense": "room used for urination and defecation — see also bathroom, men's room, ladies' room, outhouse, portable toilet, latrine, shitter, water closet", "it": ["bagno", "gabinetto", "toilette", "ritirata", "water", "cesso", "WC", "toeletta", "toletta", "latrina"]}
+{"ja": "神", "en": "god", "pos": "noun", "sense": "deity", "it": ["dio"]}
+{"ja": "悪い", "en": "bad", "pos": "adj", "sense": "not suitable or fitting", "it": ["sbagliato"]}
+{"ja": "種類", "en": "kind", "pos": "noun", "sense": "type, race, category", "it": ["genere", "tipo"]}
+{"ja": "禁止", "en": "ban", "pos": "noun", "sense": "prohibition — see also prohibition", "it": ["proibizione", "divieto"]}
+{"ja": "ベッド", "en": "bed", "pos": "noun", "sense": "piece of furniture", "it": ["letto", "giaciglio"]}
+{"ja": "とても", "en": "so", "pos": "adv", "sense": "very", "it": ["tanto", "veramente"]}
+{"ja": "そう", "en": "so", "pos": "adv", "sense": "to a particular extent", "it": ["tanto", "così"]}
+{"ja": "聞く", "en": "hear", "pos": "verb", "sense": "to perceive with the ear", "it": ["sentire", "udire"]}
+{"ja": "伺う", "en": "hear", "pos": "verb", "sense": "to perceive with the ear", "it": ["sentire", "udire"]}
+{"ja": "考える", "en": "think", "pos": "verb", "sense": "be of the opinion that — see also believe, opine", "it": ["credere", "pensare", "ritenere"]}
+{"ja": "会話", "en": "talk", "pos": "noun", "sense": "conversation", "it": ["conversazione"]}
+{"ja": "から", "en": "from", "pos": "prep", "sense": "with the origin, starting point or initial reference of or at", "it": ["da", "di"]}
+{"ja": "より", "en": "from", "pos": "prep", "sense": "with the origin, starting point or initial reference of or at", "it": ["da", "di"]}
+{"ja": "読む", "en": "read", "pos": "verb", "sense": "to look at and interpret letters or other information", "it": ["leggere"]}
+{"ja": "引く", "en": "draw", "pos": "verb", "sense": "to pull out, unsheath", "it": ["estrarre"]}
+{"ja": "見る", "en": "look", "pos": "verb", "sense": "to try to see", "it": ["guardare"]}
+{"ja": "我々", "en": "we", "pos": "pron", "sense": "generic we (the speaker and at least one other person, regardless of whether it's the person being addressed)", "it": ["noi", "noialtri"]}
+{"ja": "うち", "en": "we", "pos": "pron", "sense": "generic we (the speaker and at least one other person, regardless of whether it's the person being addressed)", "it": ["noi", "noialtri"]}
+{"ja": "彼女", "en": "she", "pos": "pron", "sense": "person", "it": ["lei", "ella"]}
+{"ja": "奴", "en": "she", "pos": "pron", "sense": "person", "it": ["lei", "ella"]}
+{"ja": "耳", "en": "ear", "pos": "noun", "sense": "organ of hearing", "it": ["orecchio", "orecchia", "orecchie"]}
+{"ja": "舌", "en": "tongue", "pos": "noun", "sense": "organ", "it": ["lingua"]}
+{"ja": "足", "en": "foot", "pos": "noun", "sense": "part of human body", "it": ["piede"]}
+{"ja": "足", "en": "foot", "pos": "noun", "sense": "part of animal’s body", "it": ["zampa"]}
+{"ja": "天使", "en": "angel", "pos": "noun", "sense": "messenger from a deity", "it": ["angelo"]}
+{"ja": "面", "en": "face", "pos": "noun", "sense": "geometry: bounding surface of a polyhedron — see also side", "it": ["faccia"]}
+{"ja": "細い", "en": "slim", "pos": "adj", "sense": "slender", "it": ["snello", "magro", "affusolato"]}
+{"ja": "なくす", "en": "lose", "pos": "verb", "sense": "cease to have in one's possession or capability", "it": ["perdere", "smarrire"]}
+{"ja": "落とす", "en": "lose", "pos": "verb", "sense": "cease to have in one's possession or capability", "it": ["perdere", "smarrire"]}
+{"ja": "失う", "en": "lose", "pos": "verb", "sense": "cease to have in one's possession or capability", "it": ["perdere", "smarrire"]}
+{"ja": "交通", "en": "traffic", "pos": "noun", "sense": "pedestrians or vehicles on roads or on the air", "it": ["traffico", "viabilità"]}
+{"ja": "出る", "en": "exit", "pos": "verb", "sense": "to go out or go away from a place or situation — see also depart, leave, egress", "it": ["uscire"]}
+{"ja": "習慣", "en": "usage", "pos": "noun", "sense": "habit or accepted practice", "it": ["uso", "usi"]}
+{"ja": "か", "en": "whether", "pos": "conj", "sense": "if, whether or not", "it": ["se"]}
+{"ja": "期間", "en": "while", "pos": "noun", "sense": "uncertain duration of time, a period of time", "it": ["periodo", "po'", "lasso di tempo"]}
+{"ja": "難しい", "en": "hard", "pos": "adj", "sense": "requiring a lot of effort to do or understand", "it": ["duro", "difficile", "intenso"]}
+{"ja": "生む", "en": "give birth", "pos": "verb", "sense": "produce new life", "it": ["dare alla luce", "venire al mondo", "far nascere", "partorire"]}
+{"ja": "力", "en": "force", "pos": "noun", "sense": "physical quantity", "it": ["forza"]}
+{"ja": "勢力", "en": "force", "pos": "noun", "sense": "group that aims to attack, control, or constrain", "it": ["forza"]}
+{"ja": "重量", "en": "mass", "pos": "noun", "sense": "physics: quantity of matter which a body contains", "it": ["massa"]}
+{"ja": "法律", "en": "law", "pos": "noun", "sense": "body of rules established in a community by its authorities", "it": ["legge"]}
+{"ja": "距離", "en": "distance", "pos": "noun", "sense": "(countable, uncountable) amount of space between points", "it": ["distanza"]}
+{"ja": "列車", "en": "train", "pos": "noun", "sense": "line of connected cars or carriages", "it": ["treno"]}
+{"ja": "電車", "en": "train", "pos": "noun", "sense": "line of connected cars or carriages", "it": ["treno"]}
+{"ja": "痛み", "en": "pain", "pos": "noun", "sense": "ache or bodily suffering", "it": ["dolore"]}
+{"ja": "苦痛", "en": "pain", "pos": "noun", "sense": "ache or bodily suffering", "it": ["dolore"]}
+{"ja": "人種", "en": "race", "pos": "noun", "sense": "a large group of people distinguished from others on the basis of physical characteristics", "it": ["razza"]}
+{"ja": "少女", "en": "maid", "pos": "noun", "sense": "young female", "it": ["signorina"]}
+{"ja": "環境", "en": "environment", "pos": "noun", "sense": "area around something", "it": ["ambiente"]}
+{"ja": "科学", "en": "science", "pos": "noun", "sense": "particular discipline or branch of learning", "it": ["scienza"]}
+{"ja": "技術", "en": "technology", "pos": "noun", "sense": "a particular technological concept", "it": ["tecnologia"]}
+{"ja": "熊", "en": "bear", "pos": "noun", "sense": "large mammal of family Ursidae", "it": ["orso"]}
+{"ja": "運ぶ", "en": "bear", "pos": "verb", "sense": "to carry", "it": ["portare"]}
+{"ja": "甘い", "en": "sweet", "pos": "adj", "sense": "having a taste of sugar", "it": ["dolce", "zuccheroso"]}
+{"ja": "人", "en": "human", "pos": "noun", "sense": "human being", "it": ["uomo", "umano", "essere umano"]}
+{"ja": "人間", "en": "human", "pos": "noun", "sense": "human being", "it": ["uomo", "umano", "essere umano"]}
+{"ja": "人類", "en": "human", "pos": "noun", "sense": "human being", "it": ["uomo", "umano", "essere umano"]}
+{"ja": "家族", "en": "family", "pos": "noun", "sense": "immediate family [as a group], e.g. parents and their children", "it": ["famiglia"]}
+{"ja": "家庭", "en": "family", "pos": "noun", "sense": "immediate family [as a group], e.g. parents and their children", "it": ["famiglia"]}
+{"ja": "親戚", "en": "family", "pos": "noun", "sense": "group of people related by blood, marriage, law, or custom", "it": ["famiglia"]}
+{"ja": "親族", "en": "family", "pos": "noun", "sense": "group of people related by blood, marriage, law, or custom", "it": ["famiglia"]}
+{"ja": "家庭", "en": "family", "pos": "noun", "sense": "group of people related by blood, marriage, law, or custom", "it": ["famiglia"]}
+{"ja": "そこ", "en": "there", "pos": "adv", "sense": "in or at that place (position)", "it": ["lì", "là", "ivi"]}
+{"ja": "あそこ", "en": "there", "pos": "adv", "sense": "in or at that place (position)", "it": ["lì", "là", "ivi"]}
+{"ja": "導く", "en": "lead", "pos": "verb", "sense": "guide or conduct oneself", "it": ["comportarsi"]}
+{"ja": "率いる", "en": "lead", "pos": "verb", "sense": "intransitive: to guide or conduct", "it": ["comportarsi"]}
+{"ja": "導く", "en": "lead", "pos": "verb", "sense": "intransitive: to guide or conduct", "it": ["comportarsi"]}
+{"ja": "ほら", "en": "behold", "pos": "intj", "sense": "Translations", "it": ["ecco"]}
+{"ja": "割れる", "en": "break", "pos": "verb", "sense": "intransitive: to separate into (to end up in) two or more pieces", "it": ["rompersi", "spezzarsi"]}
+{"ja": "割る", "en": "break", "pos": "verb", "sense": "transitive: to separate into (to cause to end up in) two or more pieces", "it": ["rompere", "spezzare"]}
+{"ja": "壊す", "en": "break", "pos": "verb", "sense": "transitive: to separate into (to cause to end up in) two or more pieces", "it": ["rompere", "spezzare"]}
+{"ja": "壊れる", "en": "break", "pos": "verb", "sense": "intransitive: to stop functioning properly or altogether", "it": ["rompersi", "scassarsi"]}
+{"ja": "壊す", "en": "break", "pos": "verb", "sense": "transitive: to cause to stop functioning", "it": ["fermare", "interrompere", "stoppare"]}
+{"ja": "休憩", "en": "break", "pos": "noun", "sense": "rest or pause, usually from work", "it": ["pausa", "sosta"]}
+{"ja": "番組", "en": "broadcast", "pos": "noun", "sense": "programme transmitted", "it": ["programma"]}
+{"ja": "焼く", "en": "burn", "pos": "verb", "sense": "to cause to be consumed by fire", "it": ["bruciare", "incendiare", "ustionare"]}
+{"ja": "燃える", "en": "burn", "pos": "verb", "sense": "to be consumed by fire — see also deflagrate", "it": ["bruciare", "ardere"]}
+{"ja": "捕まえる", "en": "catch", "pos": "verb", "sense": "to intercept an object in the air etc.", "it": ["afferrare", "prendere"]}
+{"ja": "来る", "en": "come", "pos": "verb", "sense": "to move nearer", "it": ["venire"]}
+{"ja": "いらっしゃる", "en": "come", "pos": "verb", "sense": "to move nearer", "it": ["venire"]}
+{"ja": "参る", "en": "come", "pos": "verb", "sense": "to move nearer", "it": ["venire"]}
+{"ja": "着く", "en": "come", "pos": "verb", "sense": "to arrive, to appear", "it": ["arrivare", "apparire", "manifestarsi"]}
+{"ja": "切る", "en": "cut", "pos": "verb", "sense": "to divide with a sharp instrument", "it": ["tagliare"]}
+{"ja": "触れる", "en": "feel", "pos": "verb", "sense": "transitive: to sense by touch", "it": ["sentire"]}
+{"ja": "戦う", "en": "fight", "pos": "verb", "sense": "(transitive) to contend in physical conflict against", "it": ["combattere"]}
+{"ja": "肉", "en": "flesh", "pos": "noun", "sense": "body tissue", "it": ["carne"]}
+{"ja": "身", "en": "flesh", "pos": "noun", "sense": "body tissue", "it": ["carne"]}
+{"ja": "飛ぶ", "en": "fly", "pos": "verb", "sense": "to travel through air", "it": ["volare"]}
+{"ja": "許す", "en": "forgive", "pos": "verb", "sense": "(''transitive'') to pardon", "it": ["perdonare"]}
+{"ja": "得る", "en": "get", "pos": "verb", "sense": "to obtain", "it": ["ottenere", "prendere"]}
+{"ja": "鳴く", "en": "go", "pos": "verb", "sense": "to make (a specified sound)", "it": ["fare"]}
+{"ja": "育つ", "en": "grow", "pos": "verb", "sense": "(intransitive) to become bigger", "it": ["crescere", "ingrossarsi", "svilupparsi"]}
+{"ja": "生える", "en": "grow", "pos": "verb", "sense": "(intransitive) to become bigger", "it": ["crescere", "ingrossarsi", "svilupparsi"]}
+{"ja": "打つ", "en": "hit", "pos": "verb", "sense": "to administer a blow — see also strike", "it": ["colpire", "picchiare", "battere"]}
+{"ja": "叩く", "en": "hit", "pos": "verb", "sense": "to administer a blow — see also strike", "it": ["colpire", "picchiare", "battere"]}
+{"ja": "持つ", "en": "hold", "pos": "verb", "sense": "to keep possession — see also sustain, protect", "it": ["mantenere", "tenere", "serbare"]}
+{"ja": "去る", "en": "leave", "pos": "verb", "sense": "to depart (intransitive)", "it": ["partire", "andarsene"]}
+{"ja": "明かり", "en": "light", "pos": "noun", "sense": "source of illumination", "it": ["luce"]}
+{"ja": "軽い", "en": "light", "pos": "adj", "sense": "of low weight", "it": ["leggero"]}
+{"ja": "読書", "en": "reading", "pos": "noun", "sense": "process of interpreting written language", "it": ["lettura"]}
+{"ja": "引き起こす", "en": "make", "pos": "verb", "sense": "to cause to do", "it": ["fare"]}
+{"ja": "させる", "en": "make", "pos": "verb", "sense": "to cause to do", "it": ["fare"]}
+{"ja": "背", "en": "back", "pos": "noun", "sense": "the rear of body", "it": ["schiena", "dorso"]}
+{"ja": "背中", "en": "back", "pos": "noun", "sense": "the rear of body", "it": ["schiena", "dorso"]}
+{"ja": "最後", "en": "back", "pos": "noun", "sense": "that which is farthest away from the front — see also rear", "it": ["fondo"]}
+{"ja": "後ろ", "en": "back", "pos": "noun", "sense": "that which is farthest away from the front — see also rear", "it": ["fondo"]}
+{"ja": "ワイン", "en": "wine", "pos": "noun", "sense": "alcoholic beverage made from grapes — see also port wine, chianti", "it": ["vino"]}
+{"ja": "ケーブル", "en": "cable", "pos": "noun", "sense": "assembly of wires for electricity", "it": ["cavo", "cavo elettrico"]}
+{"ja": "話す", "en": "speak", "pos": "verb", "sense": "to be able to communicate in a language", "it": ["parlare"]}
+{"ja": "物質", "en": "substance", "pos": "noun", "sense": "physical matter; material — see also matter", "it": ["sostanza"]}
+{"ja": "虫", "en": "bug", "pos": "noun", "sense": "a colloquial name for various arthropods and other similar creeping creatures", "it": ["bacarozzo"]}
+{"ja": "何故", "en": "why", "pos": "adv", "sense": "(interrogative) for what reason", "it": ["perché"]}
+{"ja": "何時", "en": "when", "pos": "adv", "sense": "at what time, as a direct question", "it": ["quando"]}
+{"ja": "いつ", "en": "when", "pos": "adv", "sense": "at what time, as a direct question", "it": ["quando"]}
+{"ja": "どこ", "en": "where", "pos": "adv", "sense": "at or in which place", "it": ["dove"]}
+{"ja": "そこ", "en": "where", "pos": "adv", "sense": "at or in which place", "it": ["dove"]}
+{"ja": "中", "en": "among", "pos": "prep", "sense": "of a person or thing: in the midst of and surrounded by (other people or things)", "it": ["tra", "fra", "in mezzo a"]}
+{"ja": "間", "en": "among", "pos": "prep", "sense": "of a person or thing: in the midst of and surrounded by (other people or things)", "it": ["tra", "fra", "in mezzo a"]}
+{"ja": "攻撃", "en": "attack", "pos": "noun", "sense": "attempt to cause damage, injury, or death", "it": ["attacco"]}
+{"ja": "円", "en": "circle", "pos": "noun", "sense": "geometry: set of points that are equally distant from a center", "it": ["cerchio"]}
+{"ja": "丸", "en": "circle", "pos": "noun", "sense": "geometry: set of points that are equally distant from a center", "it": ["cerchio"]}
+{"ja": "サークル", "en": "circle", "pos": "noun", "sense": "specific group of persons", "it": ["circolo", "gruppo", "cenacolo", "congrega", "associazione"]}
+{"ja": "回る", "en": "circle", "pos": "verb", "sense": "travel around along a curved path", "it": ["cerchiare"]}
+{"ja": "比較", "en": "comparison", "pos": "noun", "sense": "act of comparing or the state of being compared", "it": ["paragone", "confronto", "comparazione"]}
+{"ja": "保証", "en": "pledge", "pos": "noun", "sense": "solemn promise", "it": ["promessa solenne"]}
+{"ja": "通う", "en": "attend", "pos": "verb", "sense": "(''ambitransitive'') to be present at or regularly go to", "it": ["partecipare", "frequentare"]}
+{"ja": "易い", "en": "simple", "pos": "adj", "sense": "uncomplicated", "it": ["semplice", "mero"]}
+{"ja": "袋", "en": "bag", "pos": "noun", "sense": "flexible container", "it": ["sacco", "busta"]}
+{"ja": "バッグ", "en": "bag", "pos": "noun", "sense": "flexible container", "it": ["sacco", "busta"]}
+{"ja": "パン", "en": "bread", "pos": "noun", "sense": "baked dough made from cereals", "it": ["pane"]}
+{"ja": "状態", "en": "condition", "pos": "noun", "sense": "health status of a patient", "it": ["condizione"]}
+{"ja": "状態", "en": "condition", "pos": "noun", "sense": "state of an object", "it": ["condizione"]}
+{"ja": "バター", "en": "butter", "pos": "noun", "sense": "soft foodstuff made from milk", "it": ["burro", "butirro"]}
+{"ja": "橋", "en": "bridge", "pos": "noun", "sense": "construction or natural feature that spans a divide", "it": ["ponte"]}
+{"ja": "美しい", "en": "beautiful", "pos": "adj", "sense": "attractive", "it": ["bello", "bella", "affascinante", "incantevole", "meraviglioso"]}
+{"ja": "素敵", "en": "beautiful", "pos": "adj", "sense": "attractive", "it": ["bello", "bella", "affascinante", "incantevole", "meraviglioso"]}
+{"ja": "民主", "en": "democracy", "pos": "noun", "sense": "rule by the people", "it": ["democrazia"]}
+{"ja": "民主", "en": "democracy", "pos": "noun", "sense": "government under the rule of its people", "it": ["democrazia"]}
+{"ja": "リング", "en": "ring", "pos": "noun", "sense": "place where some sports take place", "it": ["ring"]}
+{"ja": "鳴る", "en": "ring", "pos": "verb", "sense": "(intr.) to produce a resonant sound", "it": ["suonare", "scampanellare"]}
+{"ja": "走る", "en": "run", "pos": "verb", "sense": "to move quickly on two feet", "it": ["correre"]}
+{"ja": "小屋", "en": "shed", "pos": "noun", "sense": "temporary structure to shelter something", "it": ["ripostiglio", "baracca"]}
+{"ja": "偶然", "en": "fortuitous", "pos": "adj", "sense": "happening by fortune or chance — see also accidental, coincidental", "it": ["fortuito"]}
+{"ja": "興味", "en": "interest", "pos": "noun", "sense": "great attention and concern from someone", "it": ["interesse"]}
+{"ja": "関心", "en": "interest", "pos": "noun", "sense": "great attention and concern from someone", "it": ["interesse"]}
+{"ja": "見せる", "en": "show", "pos": "verb", "sense": "to display", "it": ["mostrare", "fare vedere"]}
+{"ja": "示す", "en": "show", "pos": "verb", "sense": "to display", "it": ["mostrare", "fare vedere"]}
+{"ja": "閉じる", "en": "shut", "pos": "verb", "sense": "(transitive) to close", "it": ["chiudere", "serrare"]}
+{"ja": "枝", "en": "stick", "pos": "noun", "sense": "long piece of wood", "it": ["bastone"]}
+{"ja": "棒", "en": "stick", "pos": "noun", "sense": "long piece of wood", "it": ["bastone"]}
+{"ja": "棒", "en": "stick", "pos": "noun", "sense": "cylindrical piece (of chalk, wax etc)", "it": ["barretta"]}
+{"ja": "突く", "en": "stick", "pos": "verb", "sense": "to press into with a sharp point", "it": ["ficcare"]}
+{"ja": "紐", "en": "string", "pos": "noun", "sense": "long, thin structure made from twisted threads", "it": ["spago", "stringa", "laccetto", "legaccio", "corda"]}
+{"ja": "列", "en": "string", "pos": "noun", "sense": "programming: sequence of characters", "it": ["stringa", "sequenza di caratteri"]}
+{"ja": "教える", "en": "teach", "pos": "verb", "sense": "to pass on knowledge", "it": ["insegnare"]}
+{"ja": "分かる", "en": "tell", "pos": "verb", "sense": "to discern, notice, identify or distinguish", "it": ["notare"]}
+{"ja": "踏む", "en": "tread", "pos": "verb", "sense": "to beat with one's feet; to trample", "it": ["calpestare", "pestare", "pigiare"]}
+{"ja": "分かる", "en": "understand", "pos": "verb", "sense": "to grasp the meaning of", "it": ["capire", "comprendere", "intendere"]}
+{"ja": "起きる", "en": "wake", "pos": "verb", "sense": "to stop sleeping", "it": ["risvegliarsi", "svegliarsi"]}
+{"ja": "着る", "en": "wear", "pos": "verb", "sense": "to have on (clothes or accessories)", "it": ["indossare", "portare"]}
+{"ja": "掛ける", "en": "wear", "pos": "verb", "sense": "to have on (clothes or accessories)", "it": ["indossare", "portare"]}
+{"ja": "履く", "en": "wear", "pos": "verb", "sense": "to have on (clothes or accessories)", "it": ["indossare", "portare"]}
+{"ja": "被る", "en": "wear", "pos": "verb", "sense": "to have on (clothes or accessories)", "it": ["indossare", "portare"]}
+{"ja": "引き出す", "en": "withdraw", "pos": "verb", "sense": "to draw or pull (something) aside, away, or back from its original position or situation", "it": ["ritirare", "tirarsi indietro", "tirare via", "tirare indietro"]}
+{"ja": "時代", "en": "era", "pos": "noun", "sense": "time period", "it": ["era", "epoca"]}
+{"ja": "原因", "en": "cause", "pos": "noun", "sense": "source or reason of an event or action", "it": ["causa"]}
+{"ja": "瓶", "en": "bottle", "pos": "noun", "sense": "container", "it": ["bottiglia"]}
+{"ja": "行動", "en": "behavior", "pos": "noun", "sense": "way matter or systems behave", "it": ["comportamento", "condotta"]}
+{"ja": "反応", "en": "behavior", "pos": "noun", "sense": "way matter or systems behave", "it": ["comportamento", "condotta"]}
+{"ja": "脳", "en": "brain", "pos": "noun", "sense": "organ", "it": ["encefalo", "cervello", "cervella"]}
+{"ja": "確か", "en": "certain", "pos": "adj", "sense": "sure, positive, not doubting", "it": ["certo", "sicuro"]}
+{"ja": "一定", "en": "certain", "pos": "adj", "sense": "sure, positive, not doubting", "it": ["certo", "sicuro"]}
+{"ja": "ある", "en": "certain", "pos": "adj", "sense": "not specifically named, indeterminate, indefinite", "it": ["certo", "tale"]}
+{"ja": "玉", "en": "ball", "pos": "noun", "sense": "solid or hollow sphere", "it": ["palla"]}
+{"ja": "ボール", "en": "ball", "pos": "noun", "sense": "object, generally spherical, used for playing games", "it": ["pallone"]}
+{"ja": "ブレーキ", "en": "brake", "pos": "noun", "sense": "device used to slow or stop a vehicle", "it": ["freno"]}
+{"ja": "基礎", "en": "base", "pos": "noun", "sense": "1. something from which other things extend", "it": ["basi", "basamento", "fondamenta"]}
+{"ja": "覆う", "en": "cover", "pos": "verb", "sense": "to conceal or protect", "it": ["coprire", "nascondere"]}
+{"ja": "連結", "en": "connection", "pos": "noun", "sense": "act of connecting", "it": ["connessione"]}
+{"ja": "結合", "en": "connection", "pos": "noun", "sense": "act of connecting", "it": ["connessione"]}
+{"ja": "湖", "en": "lake", "pos": "noun", "sense": "body of water", "it": ["lago"]}
+{"ja": "異なる", "en": "differ", "pos": "verb", "sense": "not to have the same characteristics", "it": ["differire", "essere differente", "essere diverso"]}
+{"ja": "違う", "en": "differ", "pos": "verb", "sense": "not to have the same characteristics", "it": ["differire", "essere differente", "essere diverso"]}
+{"ja": "深い", "en": "deep", "pos": "adj", "sense": "profound", "it": ["profondo"]}
+{"ja": "鶏", "en": "chicken", "pos": "noun", "sense": "bird", "it": ["pollo", "gallo", "gallina"]}
+{"ja": "豚", "en": "pig", "pos": "noun", "sense": "mammal of family Suidae", "it": ["maiale", "porco", "suino"]}
+{"ja": "レーザー", "en": "laser", "pos": "noun", "sense": "device producing beam of light", "it": ["laser"]}
+{"ja": "気持ち", "en": "heart", "pos": "noun", "sense": "emotions or kindness", "it": ["cuore"]}
+{"ja": "心", "en": "heart", "pos": "noun", "sense": "emotions or kindness", "it": ["cuore"]}
+{"ja": "心", "en": "heart", "pos": "noun", "sense": "seat of affections, understanding or will", "it": ["cuore"]}
+{"ja": "中心", "en": "heart", "pos": "noun", "sense": "centre or core", "it": ["nocciolo"]}
+{"ja": "とる", "en": "capture", "pos": "verb", "sense": "remove or take control of opponent’s piece", "it": ["catturare", "mangiare", "prendere"]}
+{"ja": "暗い", "en": "dark", "pos": "adj", "sense": "having an absolute or relative lack of light", "it": ["buio", "oscuro", "fosco", "tetro"]}
+{"ja": "死", "en": "death", "pos": "noun", "sense": "cessation of life", "it": ["morte", "dipartita", "decesso", "morire"]}
+{"ja": "死亡", "en": "death", "pos": "noun", "sense": "cessation of life", "it": ["morte", "dipartita", "decesso", "morire"]}
+{"ja": "低い", "en": "low", "pos": "adj", "sense": "in a position comparatively close to the ground", "it": ["basso"]}
+{"ja": "長い", "en": "long", "pos": "adj", "sense": "having much distance from one point to another", "it": ["lungo"]}
+{"ja": "高い", "en": "tall", "pos": "adj", "sense": "of a building", "it": ["alto"]}
+{"ja": "命", "en": "life", "pos": "noun", "sense": "the state of being alive", "it": ["vita"]}
+{"ja": "生命", "en": "life", "pos": "noun", "sense": "the state of being alive", "it": ["vita"]}
+{"ja": "寿命", "en": "life", "pos": "noun", "sense": "duration", "it": ["durata della vita"]}
+{"ja": "家", "en": "house", "pos": "noun", "sense": "human abode", "it": ["casa"]}
+{"ja": "建物", "en": "house", "pos": "noun", "sense": "human abode", "it": ["casa"]}
+{"ja": "家屋", "en": "house", "pos": "noun", "sense": "human abode", "it": ["casa"]}
+{"ja": "金", "en": "metal", "pos": "noun", "sense": "atomic element or material made of such atoms", "it": ["metallo"]}
+{"ja": "金属", "en": "metal", "pos": "noun", "sense": "atomic element or material made of such atoms", "it": ["metallo"]}
+{"ja": "山", "en": "mountain", "pos": "noun", "sense": "large mass of earth and rock", "it": ["montagna", "monte"]}
+{"ja": "重い", "en": "heavy", "pos": "adj", "sense": "having great weight", "it": ["pesante"]}
+{"ja": "古い", "en": "old", "pos": "adj", "sense": "of an object, concept, etc: having existed for a relatively long period of time", "it": ["vecchio"]}
+{"ja": "住む", "en": "live", "pos": "verb", "sense": "have permanent residence", "it": ["abitare"]}
+{"ja": "演ずる", "en": "play", "pos": "verb", "sense": "7.8. to act or perform (a play) — see also act", "it": ["recitare"]}
+{"ja": "遊び", "en": "play", "pos": "noun", "sense": "playful activity", "it": ["gioco"]}
+{"ja": "流れ", "en": "flow", "pos": "noun", "sense": "the movement of a fluid", "it": ["flusso", "colata", "scorrimento"]}
+{"ja": "ほこり", "en": "dust", "pos": "noun", "sense": "fine, dry particles", "it": ["polvere"]}
+{"ja": "砂", "en": "sand", "pos": "noun", "sense": "finely ground rock", "it": ["sabbia", "rena"]}
+{"ja": "完全", "en": "full", "pos": "adj", "sense": "complete", "it": ["completo"]}
+{"ja": "空間", "en": "space", "pos": "noun", "sense": "bounded or specific physical extent", "it": ["spazio"]}
+{"ja": "場所", "en": "space", "pos": "noun", "sense": "bounded or specific physical extent", "it": ["spazio"]}
+{"ja": "物質", "en": "matter", "pos": "noun", "sense": "basic structural component of the universe", "it": ["materia"]}
+{"ja": "雪", "en": "snow", "pos": "noun", "sense": "partly frozen, crystalline state of water that falls from the atmosphere as precipitation in flakes; falling of such flakes; accumulation of them as a white layer", "it": ["neve"]}
+{"ja": "鍵", "en": "key", "pos": "noun", "sense": "device designed to open and close a lock", "it": ["chiave"]}
+{"ja": "鍵", "en": "key", "pos": "noun", "sense": "crucial step", "it": ["chiave", "cruciale"]}
+{"ja": "鍵", "en": "key", "pos": "noun", "sense": "part of a piano or musical keyboard", "it": ["tasto"]}
+{"ja": "キー", "en": "key", "pos": "noun", "sense": "part of a piano or musical keyboard", "it": ["tasto"]}
+{"ja": "原", "en": "field", "pos": "noun", "sense": "land area free of woodland, cities, and towns; open country", "it": ["campo"]}
+{"ja": "畑", "en": "field", "pos": "noun", "sense": "wide, open space used to grow crops or to hold farm animals", "it": ["campo"]}
+{"ja": "フィールド", "en": "field", "pos": "noun", "sense": "sports: area reserved for playing a game", "it": ["campo"]}
+{"ja": "場", "en": "field", "pos": "noun", "sense": "physics: region affected by a particular force", "it": ["campo"]}
+{"ja": "界", "en": "field", "pos": "noun", "sense": "physics: region affected by a particular force", "it": ["campo"]}
+{"ja": "空", "en": "heaven", "pos": "noun", "sense": "sky", "it": ["cielo"]}
+{"ja": "天", "en": "heaven", "pos": "noun", "sense": "sky", "it": ["cielo"]}
+{"ja": "女性", "en": "feminine", "pos": "adj", "sense": "of the feminine grammatical gender distinction", "it": ["femminile"]}
+{"ja": "軌道", "en": "orbit", "pos": "noun", "sense": "path of one object around another", "it": ["orbita"]}
+{"ja": "状態", "en": "state", "pos": "noun", "sense": "a condition", "it": ["stato"]}
+{"ja": "述べる", "en": "state", "pos": "verb", "sense": "declare to be a fact — see also assert, declare, affirm", "it": ["dichiarare", "statuire"]}
+{"ja": "投票", "en": "vote", "pos": "noun", "sense": "formalised choice", "it": ["voto"]}
+{"ja": "大勢", "en": "crowd", "pos": "noun", "sense": "group of people", "it": ["folla", "turba", "torma", "fiumana", "stuolo", "massa", "moltitudine"]}
+{"ja": "なでる", "en": "stroke", "pos": "verb", "sense": "to move one’s hand or an object along (a surface) in one direction, touching it lightly", "it": ["accarezzare"]}
+{"ja": "撫でる", "en": "stroke", "pos": "verb", "sense": "to move one’s hand or an object along (a surface) in one direction, touching it lightly", "it": ["accarezzare"]}
+{"ja": "船舶", "en": "vessel", "pos": "noun", "sense": "craft", "it": ["vascello", "imbarcazione", "bastimento", "nave", "barca", "barcone", "chiatta", "transatlantico"]}
+{"ja": "容器", "en": "vessel", "pos": "noun", "sense": "container", "it": ["recipiente", "contenitore", "brocca", "caraffa", "bricco", "cuccuma", "boccale"]}
+{"ja": "落ち着く", "en": "settle", "pos": "verb", "sense": "to fix one's dwelling", "it": ["stanziarsi"]}
+{"ja": "粉", "en": "powder", "pos": "noun", "sense": "fine particles of any dry substance", "it": ["polvere"]}
+{"ja": "通る", "en": "pass", "pos": "verb", "sense": "to go by, over, or through", "it": ["passare"]}
+{"ja": "過ぎる", "en": "pass", "pos": "verb", "sense": "to go by, over, or through", "it": ["passare"]}
+{"ja": "ベース", "en": "bass", "pos": "noun", "sense": "musical instrument", "it": ["basso"]}
+{"ja": "家", "en": "home", "pos": "noun", "sense": "house or structure in which someone lives — see also domicile, dwelling, abode", "it": ["casa", "focolare"]}
+{"ja": "ペット", "en": "pet", "pos": "noun", "sense": "an animal kept as a companion", "it": ["animale da compagnia", "animale d'affezione", "animale domestico"]}
+{"ja": "撫でる", "en": "pet", "pos": "verb", "sense": "fondle (an animal)", "it": ["accarezzare"]}
+{"ja": "板", "en": "plank", "pos": "noun", "sense": "long, broad and thick piece of timber", "it": ["tavola", "asse"]}
+{"ja": "水素", "en": "hydrogen", "pos": "noun", "sense": "lightest chemical element", "it": ["idrogeno"]}
+{"ja": "市長", "en": "mayor", "pos": "noun", "sense": "leader of a city", "it": ["sindaco", "sindaca", "primo cittadino", "prima cittadina"]}
+{"ja": "メニュー", "en": "menu", "pos": "noun", "sense": "list of dishes offered in a restaurant", "it": ["menù"]}
+{"ja": "マーク", "en": "mark", "pos": "noun", "sense": "indication for reference or measurement", "it": ["segno", "tacca"]}
+{"ja": "理由", "en": "reason", "pos": "noun", "sense": "that which causes: a cause", "it": ["ragione", "causa", "perché"]}
+{"ja": "原因", "en": "reason", "pos": "noun", "sense": "that which causes: a cause", "it": ["ragione", "causa", "perché"]}
+{"ja": "桃", "en": "peach", "pos": "noun", "sense": "fruit", "it": ["pesca"]}
+{"ja": "嬉しい", "en": "happy", "pos": "adj", "sense": "contented, joyous", "it": ["felice", "lieto", "contento"]}
+{"ja": "庭", "en": "garden", "pos": "noun", "sense": "piece of land outside with flowers and plants", "it": ["giardino"]}
+{"ja": "古典", "en": "classic", "pos": "noun", "sense": "lasting work", "it": ["classico"]}
+{"ja": "形", "en": "image", "pos": "noun", "sense": "graphical representation", "it": ["immagine"]}
+{"ja": "姿", "en": "image", "pos": "noun", "sense": "graphical representation", "it": ["immagine"]}
+{"ja": "像", "en": "image", "pos": "noun", "sense": "graphical representation", "it": ["immagine"]}
+{"ja": "映像", "en": "image", "pos": "noun", "sense": "graphical representation", "it": ["immagine"]}
+{"ja": "連結", "en": "link", "pos": "noun", "sense": "connection", "it": ["collegamento", "lega", "legame", "connessione", "rapporto"]}
+{"ja": "リンク", "en": "link", "pos": "noun", "sense": "computing: short for hyperlink — see also hyperlink", "it": ["link", "collegamento"]}
+{"ja": "労働", "en": "labour", "pos": "noun", "sense": "work", "it": ["lavoro"]}
+{"ja": "意味", "en": "sense", "pos": "noun", "sense": "meaning or reason", "it": ["senso", "significato"]}
+{"ja": "片付ける", "en": "order", "pos": "verb", "sense": "to set in (a good) order", "it": ["ordinare"]}
+{"ja": "訪ねる", "en": "call", "pos": "verb", "sense": "to pay a social visit", "it": ["visitare"]}
+{"ja": "魔法", "en": "magic", "pos": "noun", "sense": "use of rituals or actions exploiting the supernatural", "it": ["magia"]}
+{"ja": "蹴る", "en": "kick", "pos": "verb", "sense": "strike with or raise the foot or leg", "it": ["calciare"]}
+{"ja": "海", "en": "sea", "pos": "noun", "sense": "body of water", "it": ["mare"]}
+{"ja": "巨人", "en": "legend", "pos": "noun", "sense": "any person of extraordinary accomplishment", "it": ["mito", "mostro sacro", "leggenda"]}
+{"ja": "続き", "en": "sequel", "pos": "noun", "sense": "a narrative written after another narrative set in the same universe", "it": ["seguito"]}
+{"ja": "実験", "en": "test", "pos": "noun", "sense": "challenge, trial", "it": ["prova", "verifica"]}
+{"ja": "試す", "en": "test", "pos": "verb", "sense": "to challenge", "it": ["testare", "mettere alla prova"]}
+{"ja": "線", "en": "line", "pos": "noun", "sense": "path through two or more points, threadlike mark", "it": ["linea", "riga"]}
+{"ja": "ライン", "en": "line", "pos": "noun", "sense": "path through two or more points, threadlike mark", "it": ["linea", "riga"]}
+{"ja": "列", "en": "line", "pos": "noun", "sense": "straight sequence of people, queue", "it": ["coda", "fila", "linea"]}
+{"ja": "行", "en": "line", "pos": "noun", "sense": "single horizontal row of text on a screen, printed paper, etc.", "it": ["riga"]}
+{"ja": "テレビ", "en": "TV", "pos": "noun", "sense": "abbreviation for television", "it": ["TV", "tivù"]}
+{"ja": "被告", "en": "defendant", "pos": "noun", "sense": "person prosecuted or sued, the accused", "it": ["imputato", "imputata", "accusato", "accusata"]}
+{"ja": "ミルク", "en": "milk", "pos": "noun", "sense": "liquid", "it": ["latte"]}
+{"ja": "牛乳", "en": "milk", "pos": "noun", "sense": "liquid", "it": ["latte"]}
+{"ja": "飛行", "en": "flight", "pos": "noun", "sense": "act of flying", "it": ["volo", "fuga"]}
+{"ja": "飛行", "en": "flight", "pos": "noun", "sense": "journey made by an aircraft", "it": ["volo"]}
+{"ja": "便", "en": "flight", "pos": "noun", "sense": "journey made by an aircraft", "it": ["volo"]}
+{"ja": "濃度", "en": "density", "pos": "noun", "sense": "number of particles or other quantity contained by a given volume", "it": ["densità"]}
+{"ja": "パソコン", "en": "PC", "pos": "noun", "sense": "initialism of personal computer", "it": ["PC"]}
+{"ja": "鍋", "en": "pot", "pos": "noun", "sense": "vessel for cooking or storing food etc.", "it": ["pentola", "vaso", "marmitta", "pignatta"]}
+{"ja": "間違い", "en": "error", "pos": "noun", "sense": "mistake — see also mistake", "it": ["errore", "sbaglio"]}
+{"ja": "半分", "en": "half", "pos": "noun", "sense": "one of two roughly equal parts into which anything may be divided", "it": ["metà"]}
+{"ja": "道具", "en": "tool", "pos": "noun", "sense": "mechanical device intended to make a task easier", "it": ["arnese", "strumento", "utensile", "mezzo"]}
+{"ja": "ツール", "en": "tool", "pos": "noun", "sense": "mechanical device intended to make a task easier", "it": ["arnese", "strumento", "utensile", "mezzo"]}
+{"ja": "ツール", "en": "tool", "pos": "noun", "sense": "software for developers", "it": ["strumento"]}
+{"ja": "保守", "en": "maintenance", "pos": "noun", "sense": "keeping a machine or system in service — see also care", "it": ["manutenzione"]}
+{"ja": "維持", "en": "maintenance", "pos": "noun", "sense": "keeping a machine or system in service — see also care", "it": ["manutenzione"]}
+{"ja": "意識", "en": "consciousness", "pos": "noun", "sense": "awareness", "it": ["conoscenza", "coscienza"]}
+{"ja": "透明", "en": "transparent", "pos": "adj", "sense": "see-through, clear", "it": ["trasparente"]}
+{"ja": "電子", "en": "electronic", "pos": "adj", "sense": "pertaining to electrons", "it": ["elettronico"]}
+{"ja": "後悔", "en": "regret", "pos": "noun", "sense": "instance of such an emotion", "it": ["rammarico", "rimpianto", "rimorso", "pentimento"]}
+{"ja": "問題", "en": "problem", "pos": "noun", "sense": "difficulty", "it": ["problema"]}
+{"ja": "号", "en": "degree", "pos": "noun", "sense": "academic award", "it": ["laurea"]}
+{"ja": "度", "en": "degree", "pos": "noun", "sense": "unit of measurement of temperature", "it": ["grado"]}
+{"ja": "手段", "en": "way", "pos": "noun", "sense": "method or manner", "it": ["maniera", "modo"]}
+{"ja": "方法", "en": "way", "pos": "noun", "sense": "method or manner", "it": ["maniera", "modo"]}
+{"ja": "仕方", "en": "way", "pos": "noun", "sense": "method or manner", "it": ["maniera", "modo"]}
+{"ja": "望む", "en": "will", "pos": "verb", "sense": "to wish or desire", "it": ["volere"]}
+{"ja": "願う", "en": "will", "pos": "verb", "sense": "to wish or desire", "it": ["volere"]}
+{"ja": "ネットワーク", "en": "net", "pos": "noun", "sense": "interconnecting system", "it": ["rete"]}
+{"ja": "相手", "en": "mate", "pos": "noun", "sense": "of breeding animal: sexual partner", "it": ["copulatore", "riproduttore"]}
+{"ja": "映画", "en": "movie", "pos": "noun", "sense": "motion picture", "it": ["film", "pellicola"]}
+{"ja": "中心", "en": "center", "pos": "noun", "sense": "point equidistant from all points on the perimeter of a circle", "it": ["centro"]}
+{"ja": "中央", "en": "center", "pos": "noun", "sense": "point equidistant from all points on the perimeter of a circle", "it": ["centro"]}
+{"ja": "真ん中", "en": "center", "pos": "noun", "sense": "point equidistant from all points on the perimeter of a circle", "it": ["centro"]}
+{"ja": "中心", "en": "center", "pos": "noun", "sense": "point equidistant from all points on the surface of a sphere", "it": ["centro"]}
+{"ja": "対", "en": "pair", "pos": "noun", "sense": "two similar or identical things", "it": ["paio"]}
+{"ja": "炉", "en": "furnace", "pos": "noun", "sense": "device for heating in a factory, melting metals, etc", "it": ["fornace", "bruciatore", "caldaia"]}
+{"ja": "経済", "en": "economy", "pos": "noun", "sense": "effective management of the resources of a community or system", "it": ["economia"]}
+{"ja": "奴隷", "en": "slave", "pos": "noun", "sense": "person owned by another", "it": ["schiavo", "schiava"]}
+{"ja": "奴隷", "en": "slave", "pos": "noun", "sense": "person forced to work for another", "it": ["schiavo"]}
+{"ja": "リスク", "en": "risk", "pos": "noun", "sense": "possible, usually negative, outcome", "it": ["rischio"]}
+{"ja": "危険", "en": "risk", "pos": "noun", "sense": "possible, usually negative, outcome", "it": ["rischio"]}
+{"ja": "連結", "en": "nexus", "pos": "noun", "sense": "form or state of connection", "it": ["nesso", "connessione", "legame"]}
+{"ja": "ユーザー", "en": "user", "pos": "noun", "sense": "person who uses a computer", "it": ["utente"]}
+{"ja": "寺", "en": "temple", "pos": "noun", "sense": "place of worship — see also place of worship", "it": ["tempio"]}
+{"ja": "神社", "en": "temple", "pos": "noun", "sense": "place of worship — see also place of worship", "it": ["tempio"]}
+{"ja": "皮膚", "en": "skin", "pos": "noun", "sense": "outer protective layer of the body of a person or animal", "it": ["pelle"]}
+{"ja": "肌", "en": "skin", "pos": "noun", "sense": "outer protective layer of the body of a person or animal", "it": ["pelle"]}
+{"ja": "大声", "en": "loud", "pos": "adj", "sense": "of a sound", "it": ["forte"]}
+{"ja": "煩い", "en": "loud", "pos": "adj", "sense": "of a sound", "it": ["forte"]}
+{"ja": "運命", "en": "fate", "pos": "noun", "sense": "destiny", "it": ["destino", "sorte", "fato"]}
+{"ja": "新聞", "en": "newspaper", "pos": "noun", "sense": "publication", "it": ["giornale", "quotidiano"]}
+{"ja": "蛇", "en": "serpent", "pos": "noun", "sense": "snake", "it": ["serpente", "serpe"]}
+{"ja": "浜", "en": "beach", "pos": "noun", "sense": "sandy shore", "it": ["spiaggia"]}
+{"ja": "海岸", "en": "beach", "pos": "noun", "sense": "sandy shore", "it": ["spiaggia"]}
+{"ja": "要素", "en": "element", "pos": "noun", "sense": "simplest or essential part or principle of anything", "it": ["elemento"]}
+{"ja": "回転", "en": "turn", "pos": "noun", "sense": "movement about an axis ending up with the same orientation", "it": ["giro", "giravolta", "piroetta", "rotazione"]}
+{"ja": "見る", "en": "watch", "pos": "verb", "sense": "to look at for a period of time", "it": ["guardare"]}
+{"ja": "不", "en": "in-", "pos": "prefix", "sense": "reversal of meaning", "it": ["in-"]}
+{"ja": "試験", "en": "trial", "pos": "noun", "sense": "chance to test something out", "it": ["prova", "test", "cimento", "rischio"]}
+{"ja": "消す", "en": "turn off", "pos": "verb", "sense": "switch off appliance or light", "it": ["spegnere"]}
+{"ja": "切る", "en": "turn off", "pos": "verb", "sense": "switch off appliance or light", "it": ["spegnere"]}
+{"ja": "つく", "en": "turn on", "pos": "verb", "sense": "(intransitive) to power up", "it": ["accendersi"]}
+{"ja": "ハート", "en": "hearts", "pos": "noun", "sense": "the card suit (♥)", "it": ["cuori"]}
+{"ja": "クラブ", "en": "club", "pos": "noun", "sense": "association of members", "it": ["club", "circolo"]}
+{"ja": "部", "en": "club", "pos": "noun", "sense": "association of members", "it": ["club", "circolo"]}
+{"ja": "棒", "en": "club", "pos": "noun", "sense": "heavy stick for use as weapon or plaything", "it": ["clava", "bastone", "mazza"]}
+{"ja": "玉葱", "en": "onion", "pos": "noun", "sense": "Allium cepa", "it": ["cipolla"]}
+{"ja": "車", "en": "wheel", "pos": "noun", "sense": "a circular device facilitating movement or transportation", "it": ["ruota"]}
+{"ja": "輪", "en": "wheel", "pos": "noun", "sense": "a circular device facilitating movement or transportation", "it": ["ruota"]}
+{"ja": "タイヤ", "en": "tyre", "pos": "noun", "sense": "wheel covering", "it": ["gomma", "pneumatico"]}
+{"ja": "フロント", "en": "reception", "pos": "noun", "sense": "front desk", "it": ["reception", "ricezione"]}
+{"ja": "香り", "en": "scent", "pos": "noun", "sense": "distinctive odour or smell", "it": ["odore"]}
+{"ja": "匂い", "en": "scent", "pos": "noun", "sense": "distinctive odour or smell", "it": ["odore"]}
+{"ja": "臭い", "en": "scent", "pos": "noun", "sense": "distinctive odour or smell", "it": ["odore"]}
+{"ja": "角", "en": "horn", "pos": "noun", "sense": "growth on the heads of certain animals", "it": ["corno"]}
+{"ja": "種類", "en": "type", "pos": "noun", "sense": "grouping based on shared characteristics", "it": ["tipo"]}
+{"ja": "分類", "en": "type", "pos": "noun", "sense": "grouping based on shared characteristics", "it": ["tipo"]}
+{"ja": "タイプ", "en": "type", "pos": "noun", "sense": "grouping based on shared characteristics", "it": ["tipo"]}
+{"ja": "型", "en": "type", "pos": "noun", "sense": "computing theory: tag indicating data type", "it": ["tipo"]}
+{"ja": "茶", "en": "tea", "pos": "noun", "sense": "dried leaves of tea plant", "it": ["tè"]}
+{"ja": "茶", "en": "tea", "pos": "noun", "sense": "drink made from leaves of tea plant", "it": ["tè"]}
+{"ja": "前", "en": "front", "pos": "noun", "sense": "facing side", "it": ["davanti", "difronte", "avanti", "frontale", "parte anteriore", "facciata"]}
+{"ja": "手前", "en": "front", "pos": "noun", "sense": "facing side", "it": ["davanti", "difronte", "avanti", "frontale", "parte anteriore", "facciata"]}
+{"ja": "コード", "en": "code", "pos": "noun", "sense": "set of rules for converting information", "it": ["codice"]}
+{"ja": "じゃがいも", "en": "potato", "pos": "noun", "sense": "plant tuber eaten as starchy vegetable", "it": ["patata", "pomo di terra"]}
+{"ja": "コース", "en": "course", "pos": "noun", "sense": "education: learning program", "it": ["corso"]}
+{"ja": "雑誌", "en": "magazine", "pos": "noun", "sense": "periodical", "it": ["rivista", "periodico", "rivista illustrata", "pubblicazione"]}
+{"ja": "名誉", "en": "prestige", "pos": "noun", "sense": "dignity, status, or esteem", "it": ["prestigio"]}
+{"ja": "すごい", "en": "great", "pos": "intj", "sense": "great!", "it": ["grandioso", "bene", "grande"]}
+{"ja": "もう", "en": "more", "pos": "adv", "sense": "comparative of much", "it": ["più"]}
+{"ja": "列", "en": "row", "pos": "noun", "sense": "line of objects", "it": ["fila", "serie", "sequenza", "successione"]}
+{"ja": "栄養", "en": "nutrition", "pos": "noun", "sense": "nutrition", "it": ["nutrizione"]}
+{"ja": "系統", "en": "system", "pos": "noun", "sense": "group or set of related things that operate together as a complex whole", "it": ["sistema"]}
+{"ja": "系", "en": "system", "pos": "noun", "sense": "group or set of related things that operate together as a complex whole", "it": ["sistema"]}
+{"ja": "制度", "en": "system", "pos": "noun", "sense": "group or set of related things that operate together as a complex whole", "it": ["sistema"]}
+{"ja": "体系", "en": "system", "pos": "noun", "sense": "group or set of related things that operate together as a complex whole", "it": ["sistema"]}
+{"ja": "診断", "en": "diagnosis", "pos": "noun", "sense": "identification of the nature and cause of an illness", "it": ["diagnosi"]}
+{"ja": "焦点", "en": "focus", "pos": "noun", "sense": "in mathematics", "it": ["fuoco"]}
+{"ja": "パターン", "en": "pattern", "pos": "noun", "sense": "intelligible arrangement which has a mathematical, geometric, statistical etc. relationship", "it": ["schema", "regolarità", "forma"]}
+{"ja": "台", "en": "table", "pos": "noun", "sense": "item of furniture", "it": ["tavola", "tavolo"]}
+{"ja": "机", "en": "table", "pos": "noun", "sense": "item of furniture", "it": ["tavola", "tavolo"]}
+{"ja": "テーブル", "en": "table", "pos": "noun", "sense": "item of furniture", "it": ["tavola", "tavolo"]}
+{"ja": "只", "en": "just", "pos": "adv", "sense": "only, simply, merely", "it": ["solo"]}
+{"ja": "ただ", "en": "just", "pos": "adv", "sense": "only, simply, merely", "it": ["solo"]}
+{"ja": "トン", "en": "ton", "pos": "noun", "sense": "various units of mass notionally equivalent to a tun", "it": ["tonnellata"]}
+{"ja": "パソコン", "en": "personal computer", "pos": "noun", "sense": "small computer for use by one person at a time — see also PC", "it": ["personal computer", "computer personale", "calcolatore personale", "elaboratore personale", "ordinatore personale", "computatore personale", "computiere personale"]}
+{"ja": "砂漠", "en": "desert", "pos": "noun", "sense": "barren area", "it": ["deserto"]}
+{"ja": "枚", "en": "sheet", "pos": "noun", "sense": "sheet of paper", "it": ["foglio"]}
+{"ja": "シート", "en": "sheet", "pos": "noun", "sense": "sheet of paper", "it": ["foglio"]}
+{"ja": "竜", "en": "dragon", "pos": "noun", "sense": "mythical creature", "it": ["drago", "dragone"]}
+{"ja": "会話", "en": "conversation", "pos": "noun", "sense": "expression and exchange of individual ideas through talking with other people", "it": ["conversazione", "dialogo", "discorso"]}
+{"ja": "対話", "en": "conversation", "pos": "noun", "sense": "expression and exchange of individual ideas through talking with other people", "it": ["conversazione", "dialogo", "discorso"]}
+{"ja": "話", "en": "conversation", "pos": "noun", "sense": "expression and exchange of individual ideas through talking with other people", "it": ["conversazione", "dialogo", "discorso"]}
+{"ja": "管", "en": "tube", "pos": "noun", "sense": "a pipe", "it": ["tubo"]}
+{"ja": "捧げる", "en": "sacrifice", "pos": "verb", "sense": "(transitive) to offer (a human being or an animal, or an object) to a deity; (transitive) to offer a human being or an animal, or an object, to a deity", "it": ["sacrificare"]}
+{"ja": "殺人", "en": "murder", "pos": "noun", "sense": "an act of deliberate killing", "it": ["assassinio", "omicidio", "uccisione"]}
+{"ja": "殺害", "en": "murder", "pos": "noun", "sense": "an act of deliberate killing", "it": ["assassinio", "omicidio", "uccisione"]}
+{"ja": "殺す", "en": "murder", "pos": "verb", "sense": "deliberately kill", "it": ["assassinare"]}
+{"ja": "根", "en": "root", "pos": "noun", "sense": "arithmetic: number or expression which when raised to a power gives the specified number or expression", "it": ["radice"]}
+{"ja": "向こう", "en": "across", "pos": "prep", "sense": "on the opposite side", "it": ["attraverso", "dall'altra parte"]}
+{"ja": "コピー", "en": "copy", "pos": "noun", "sense": "result of copying", "it": ["copia"]}
+{"ja": "電池", "en": "battery", "pos": "noun", "sense": "device storing electricity", "it": ["pila", "batteria"]}
+{"ja": "膜", "en": "membrane", "pos": "noun", "sense": "enclosing or separating tissue", "it": ["membrana", "pergamena"]}
+{"ja": "子供", "en": "kid", "pos": "noun", "sense": "child (colloq.)", "it": ["bambino", "bimbo"]}
+{"ja": "子", "en": "kid", "pos": "noun", "sense": "child (colloq.)", "it": ["bambino", "bimbo"]}
+{"ja": "位置", "en": "location", "pos": "noun", "sense": "place", "it": ["posizione", "ubicazione"]}
+{"ja": "場所", "en": "location", "pos": "noun", "sense": "place", "it": ["posizione", "ubicazione"]}
+{"ja": "地点", "en": "location", "pos": "noun", "sense": "place", "it": ["posizione", "ubicazione"]}
+{"ja": "楽器", "en": "instrument", "pos": "noun", "sense": "musical device", "it": ["strumento"]}
+{"ja": "器具", "en": "instrument", "pos": "noun", "sense": "tool", "it": ["strumento"]}
+{"ja": "注意", "en": "alarm", "pos": "noun", "sense": "notice of approaching danger", "it": ["allarme"]}
+{"ja": "知識", "en": "wisdom", "pos": "noun", "sense": "ability to apply relevant knowledge in an insightful way", "it": ["saggezza"]}
+{"ja": "給与", "en": "allowance", "pos": "noun", "sense": "that which is allowed", "it": ["razione"]}
+{"ja": "大使", "en": "ambassador", "pos": "noun", "sense": "representative", "it": ["ambasciatore"]}
+{"ja": "幅広い", "en": "extensive", "pos": "adj", "sense": "wide", "it": ["vasto", "molto", "estenso", "esteso", "grande", "ricco"]}
+{"ja": "高度", "en": "height", "pos": "noun", "sense": "distance from bottom to top", "it": ["altezza"]}
+{"ja": "公共", "en": "public", "pos": "adj", "sense": "open to all members of a community, as opposed to only a segment of it", "it": ["pubblico"]}
+{"ja": "原料", "en": "stuff", "pos": "noun", "sense": "the tangible substance that goes into the makeup of a physical object", "it": ["tessuto", "stoffa"]}
+{"ja": "材料", "en": "stuff", "pos": "noun", "sense": "the tangible substance that goes into the makeup of a physical object", "it": ["tessuto", "stoffa"]}
+{"ja": "素材", "en": "stuff", "pos": "noun", "sense": "the tangible substance that goes into the makeup of a physical object", "it": ["tessuto", "stoffa"]}
+{"ja": "改正", "en": "amendment", "pos": "noun", "sense": "correction or addition to a law", "it": ["emendamento"]}
+{"ja": "庭", "en": "yard", "pos": "noun", "sense": "land around a house", "it": ["cortile"]}
+{"ja": "アニメ", "en": "animation", "pos": "noun", "sense": "causing images to appear to move", "it": ["animazione"]}
+{"ja": "昔", "en": "antiquity", "pos": "noun", "sense": "ancient times", "it": ["antichità"]}
+{"ja": "古代", "en": "antiquity", "pos": "noun", "sense": "ancient times", "it": ["antichità"]}
+{"ja": "とにかく", "en": "anyway", "pos": "adv", "sense": "used to indicate change of subject", "it": ["comunque", "ad ogni modo"]}
+{"ja": "かす", "en": "crumb", "pos": "noun", "sense": "small piece of biscuit, cake, etc", "it": ["briciola"]}
+{"ja": "自殺", "en": "suicide", "pos": "noun", "sense": "instance of killing oneself", "it": ["suicidio"]}
+{"ja": "筋肉", "en": "muscle", "pos": "noun", "sense": "contractile tissue", "it": ["muscolo"]}
+{"ja": "筋", "en": "muscle", "pos": "noun", "sense": "contractile tissue", "it": ["muscolo"]}
+{"ja": "動かす", "en": "move", "pos": "verb", "sense": "(transitive) to change the place of something", "it": ["muovere", "spostare"]}
+{"ja": "野郎", "en": "bastard", "pos": "noun", "sense": "contemptible etc. person", "it": ["bastardo", "figlio di puttana"]}
+{"ja": "やつ", "en": "bastard", "pos": "noun", "sense": "contemptible etc. person", "it": ["bastardo", "figlio di puttana"]}
+{"ja": "あいつ", "en": "bastard", "pos": "noun", "sense": "contemptible etc. person", "it": ["bastardo", "figlio di puttana"]}
+{"ja": "落とす", "en": "drop", "pos": "verb", "sense": "to let (something) fall; to allow (something) to fall (either by releasing hold of, or losing one's grip on)", "it": ["lasciare"]}
+{"ja": "訴える", "en": "appeal", "pos": "verb", "sense": "to call upon a person or an authority to corroborate a statement, to decide a controverted question, or to vindicate one’s rights — see also entreat, invoke", "it": ["appellarsi"]}
+{"ja": "拡大", "en": "expansion", "pos": "noun", "sense": "act of expanding", "it": ["espansione"]}
+{"ja": "拡張", "en": "expansion", "pos": "noun", "sense": "act of expanding", "it": ["espansione"]}
+{"ja": "展開", "en": "expansion", "pos": "noun", "sense": "act of expanding", "it": ["espansione"]}
+{"ja": "広げる", "en": "expand", "pos": "verb", "sense": "(transitive) to express at length or in detail", "it": ["dettagliare", "dilungare"]}
+{"ja": "意義", "en": "meaning", "pos": "noun", "sense": "symbolic value of something", "it": ["significato"]}
+{"ja": "意味", "en": "meaning", "pos": "noun", "sense": "symbolic value of something", "it": ["significato"]}
+{"ja": "意義", "en": "meaning", "pos": "noun", "sense": "significance of a thing, as \"the meaning of life\"", "it": ["significato"]}
+{"ja": "意味", "en": "meaning", "pos": "noun", "sense": "significance of a thing, as \"the meaning of life\"", "it": ["significato"]}
+{"ja": "目的", "en": "meaning", "pos": "noun", "sense": "significance of a thing, as \"the meaning of life\"", "it": ["significato"]}
+{"ja": "復活", "en": "resurrection", "pos": "noun", "sense": "act of arising from the dead", "it": ["resurrezione"]}
+{"ja": "戦前", "en": "antebellum", "pos": "adj", "sense": "of a period of time prior to a war", "it": ["anteguerra", "prebellico"]}
+{"ja": "浸透", "en": "penetration", "pos": "noun", "sense": "act of penetrating", "it": ["penetrazione"]}
+{"ja": "汁", "en": "soup", "pos": "noun", "sense": "dish", "it": ["minestra", "brodo", "zuppa"]}
+{"ja": "スープ", "en": "soup", "pos": "noun", "sense": "dish", "it": ["minestra", "brodo", "zuppa"]}
+{"ja": "期間", "en": "period", "pos": "noun", "sense": "interval of time", "it": ["periodo"]}
+{"ja": "時代", "en": "period", "pos": "noun", "sense": "history: period of time seen as coherent entity", "it": ["periodo"]}
+{"ja": "テーマ", "en": "theme", "pos": "noun", "sense": "computing: collection of color schemes, sounds, artwork etc.", "it": ["tema"]}
+{"ja": "主", "en": "lord", "pos": "noun", "sense": "master of a household", "it": ["castellano"]}
+{"ja": "底", "en": "bottom", "pos": "noun", "sense": "lowest part", "it": ["fondo"]}
+{"ja": "アルコール", "en": "alcohol", "pos": "noun", "sense": "organic chemistry sense", "it": ["alcol", "alcole"]}
+{"ja": "着く", "en": "arrive", "pos": "verb", "sense": "to reach", "it": ["arrivare", "giungere"]}
+{"ja": "章", "en": "chapter", "pos": "noun", "sense": "section in a book", "it": ["capitolo"]}
+{"ja": "花", "en": "blossom", "pos": "noun", "sense": "flowers on trees", "it": ["bocciolo"]}
+{"ja": "野生", "en": "feral", "pos": "adj", "sense": "wild or untamed", "it": ["selvaggio", "selvatico"]}
+{"ja": "戦い", "en": "battle", "pos": "noun", "sense": "struggle; a contest; as, the battle of life", "it": ["lotta"]}
+{"ja": "対象", "en": "object", "pos": "noun", "sense": "4. person or thing to which an emotion is directed", "it": ["oggetto"]}
+{"ja": "多分", "en": "perhaps", "pos": "adv", "sense": "indicating a lack of certainty", "it": ["forse"]}
+{"ja": "恐らく", "en": "perhaps", "pos": "adv", "sense": "indicating a lack of certainty", "it": ["forse"]}
+{"ja": "二", "en": "di-", "pos": "prefix", "sense": "two, twice, double", "it": ["di-"]}
+{"ja": "両", "en": "di-", "pos": "prefix", "sense": "two, twice, double", "it": ["di-"]}
+{"ja": "プログラム", "en": "program", "pos": "noun", "sense": "software application", "it": ["programma"]}
+{"ja": "まで", "en": "until", "pos": "prep", "sense": "up to the time of", "it": ["finché", "fino a quando", "fino a"]}
+{"ja": "被", "en": "-ee", "pos": "suffix", "sense": "forming words meaning a person to whom or a thing to which an action is done", "it": ["-ato", "-ata"]}
+{"ja": "放射", "en": "radiation", "pos": "noun", "sense": "shooting forth of anything from a point or surface", "it": ["radiazione"]}
+{"ja": "条件", "en": "term", "pos": "noun", "sense": "limitation, restriction or regulation", "it": ["termine"]}
+{"ja": "項", "en": "term", "pos": "noun", "sense": "one of the addends in a sum or in another mathematical operation", "it": ["termine"]}
+{"ja": "揺れる", "en": "wave", "pos": "verb", "sense": "to move back and forth repeatedly", "it": ["ondeggiare"]}
+{"ja": "美味しい", "en": "delicious", "pos": "adj", "sense": "pleasing to taste", "it": ["squisito", "delizioso", "gustoso"]}
+{"ja": "旨い", "en": "delicious", "pos": "adj", "sense": "pleasing to taste", "it": ["squisito", "delizioso", "gustoso"]}
+{"ja": "多い", "en": "much", "pos": "adv", "sense": "to a great extent", "it": ["molto"]}
+{"ja": "オフィス", "en": "office", "pos": "noun", "sense": "room(s) or building used for non-manual work", "it": ["ufficio"]}
+{"ja": "好む", "en": "like", "pos": "verb", "sense": "to enjoy", "it": ["piacere a"]}
+{"ja": "直す", "en": "fix", "pos": "verb", "sense": "to mend or repair", "it": ["aggiustare", "riparare", "mettere una pezza", "sistemare"]}
+{"ja": "注射", "en": "fix", "pos": "noun", "sense": "a single dose of an addictive drug", "it": ["dose"]}
+{"ja": "抜く", "en": "masturbate", "pos": "verb", "sense": "to masturbate", "it": ["masturbare", "masturbarsi"]}
+{"ja": "上げる", "en": "raise", "pos": "verb", "sense": "to cause to rise", "it": ["alzare", "levare"]}
+{"ja": "院", "en": "chamber", "pos": "noun", "sense": "legislative body", "it": ["camera"]}
+{"ja": "学生", "en": "student", "pos": "noun", "sense": "person enrolled at a university — see also university student", "it": ["studente", "studentessa"]}
+{"ja": "消す", "en": "delete", "pos": "verb", "sense": "to remove", "it": ["cancellare", "eliminare"]}
+{"ja": "網", "en": "web", "pos": "noun", "sense": "any interconnected set of persons, places, or things", "it": ["rete"]}
+{"ja": "職業", "en": "profession", "pos": "noun", "sense": "occupation", "it": ["professione"]}
+{"ja": "断る", "en": "refuse", "pos": "verb", "sense": "(transitive) decline (request, demand)", "it": ["rifiutare"]}
+{"ja": "ウイルス", "en": "virus", "pos": "noun", "sense": "infectious organism", "it": ["virus"]}
+{"ja": "目", "en": "oculus", "pos": "noun", "sense": "circular window or opening", "it": ["opaion"]}
+{"ja": "旅行", "en": "tour", "pos": "noun", "sense": "journey", "it": ["viaggio"]}
+{"ja": "旅", "en": "tour", "pos": "noun", "sense": "journey", "it": ["viaggio"]}
+{"ja": "ツアー", "en": "tour", "pos": "noun", "sense": "journey", "it": ["viaggio"]}
+{"ja": "バイト", "en": "byte", "pos": "noun", "sense": "8-bit unit", "it": ["byte", "bicarattere", "ottetto", "multipletto"]}
+{"ja": "意図", "en": "purpose", "pos": "noun", "sense": "intention", "it": ["intenzione", "intento"]}
+{"ja": "意向", "en": "purpose", "pos": "noun", "sense": "intention", "it": ["intenzione", "intento"]}
+{"ja": "事故", "en": "incident", "pos": "noun", "sense": "event causing interruption or crisis", "it": ["imprevisto", "inconveniente", "incidente", "anomalia"]}
+{"ja": "稼ぐ", "en": "earn", "pos": "verb", "sense": "transitive: receive (money) for working", "it": ["guadagnare"]}
+{"ja": "得る", "en": "earn", "pos": "verb", "sense": "transitive: receive (money) for working", "it": ["guadagnare"]}
+{"ja": "焼く", "en": "bake", "pos": "verb", "sense": "to cook in an oven", "it": ["cuocere (al forno)", "infornare"]}
+{"ja": "公園", "en": "park", "pos": "noun", "sense": "ground for recreation", "it": ["parco"]}
+{"ja": "すっかり", "en": "quite", "pos": "adv", "sense": "in a fully justified sense; truly", "it": ["piuttosto"]}
+{"ja": "丸で", "en": "quite", "pos": "adv", "sense": "in a fully justified sense; truly", "it": ["piuttosto"]}
+{"ja": "台所", "en": "kitchen", "pos": "noun", "sense": "room", "it": ["cucina"]}
+{"ja": "キッチン", "en": "kitchen", "pos": "noun", "sense": "room", "it": ["cucina"]}
+{"ja": "勝手", "en": "kitchen", "pos": "noun", "sense": "room", "it": ["cucina"]}
+{"ja": "胸", "en": "bosom", "pos": "noun", "sense": "chest, breast", "it": ["seno"]}
+{"ja": "ごみ", "en": "litter", "pos": "noun", "sense": "discarded items", "it": ["rifiuti", "immondizia", "spazzatura"]}
+{"ja": "空", "en": "heavens", "pos": "noun", "sense": "the sky", "it": ["cieli"]}
+{"ja": "先生", "en": "gentleman", "pos": "noun", "sense": "polite form of address to a man", "it": ["signor", "signori"]}
+{"ja": "だんな", "en": "gentleman", "pos": "noun", "sense": "polite form of address to a man", "it": ["signor", "signori"]}
+{"ja": "犠牲", "en": "victim", "pos": "noun", "sense": "a living being slain and offered as a sacrifice", "it": ["vittima"]}
+{"ja": "周年", "en": "anniversary", "pos": "noun", "sense": "day an exact number of years since an event", "it": ["anniversario"]}
+{"ja": "巣", "en": "nest", "pos": "noun", "sense": "bird-built structure", "it": ["nido"]}
+{"ja": "巣", "en": "nest", "pos": "noun", "sense": "place for depositing eggs", "it": ["nido"]}
+{"ja": "残り", "en": "rest", "pos": "noun", "sense": "remainder", "it": ["resto"]}
+{"ja": "余り", "en": "rest", "pos": "noun", "sense": "remainder", "it": ["resto"]}
+{"ja": "追求", "en": "chase", "pos": "noun", "sense": "action of the verb \"to chase\"", "it": ["caccia", "cacciare"]}
+{"ja": "在庫", "en": "stockpile", "pos": "noun", "sense": "supply of something kept for future use", "it": ["ammasso", "riserva", "scorta"]}
+{"ja": "画家", "en": "artist", "pos": "noun", "sense": "person who creates art", "it": ["artista"]}
+{"ja": "ゴール", "en": "finish line", "pos": "noun", "sense": "line marking end of a race", "it": ["traguardo", "linea d'arrivo"]}
+{"ja": "実証", "en": "demonstration", "pos": "noun", "sense": "act", "it": ["dimostrazione"]}
+{"ja": "自治", "en": "autonomous", "pos": "adj", "sense": "self-governing — see also independent, autonomic", "it": ["autonomo", "indipendente"]}
+{"ja": "部分", "en": "section", "pos": "noun", "sense": "part, piece or subdivision of anything", "it": ["sezione"]}
+{"ja": "前方", "en": "forward", "pos": "adv", "sense": "at, near or towards the front of something", "it": ["avanti"]}
+{"ja": "ごみ", "en": "garbage", "pos": "noun", "sense": "waste material", "it": ["immondizia", "spazzatura", "rifiuti"]}
+{"ja": "正常", "en": "normal", "pos": "adj", "sense": "according to norms or rules", "it": ["normale"]}
+{"ja": "通常", "en": "normal", "pos": "adj", "sense": "according to norms or rules", "it": ["normale"]}
+{"ja": "普通", "en": "normal", "pos": "adj", "sense": "usual, ordinary", "it": ["normale"]}
+{"ja": "驚き", "en": "surprise", "pos": "noun", "sense": "something not expected", "it": ["sorpresa"]}
+{"ja": "病気", "en": "ill", "pos": "adj", "sense": "in poor health, suffering from a disease", "it": ["malato"]}
+{"ja": "癒す", "en": "heal", "pos": "verb", "sense": "make better", "it": ["guarire", "sanare"]}
+{"ja": "印", "en": "sign", "pos": "noun", "sense": "a fact that shows that something exists or may happen", "it": ["segno", "indicazione", "indizio"]}
+{"ja": "記号", "en": "sign", "pos": "noun", "sense": "any of several specialized non-alphabetic symbols", "it": ["simbolo"]}
+{"ja": "腰", "en": "hip", "pos": "noun", "sense": "joint", "it": ["anca"]}
+{"ja": "領域", "en": "realm", "pos": "noun", "sense": "territory or state", "it": ["reame", "regno"]}
+{"ja": "駅", "en": "station", "pos": "noun", "sense": "place where a vehicle may stop", "it": ["stazione", "fermata"]}
+{"ja": "煮る", "en": "boil", "pos": "verb", "sense": "(transitive) heat (a liquid) until it begins to turn into a gas", "it": ["far bollire"]}
+{"ja": "測定", "en": "measure", "pos": "noun", "sense": "act or result of measuring", "it": ["misurazione", "misura"]}
+{"ja": "行為", "en": "deed", "pos": "noun", "sense": "action", "it": ["fatto", "gesto", "gesta"]}
+{"ja": "非難", "en": "charge", "pos": "noun", "sense": "accusation", "it": ["accusa", "imputazione"]}
+{"ja": "玄関", "en": "foyer", "pos": "noun", "sense": "lobby, corridor, or waiting room", "it": ["ridotto", "foyer"]}
+{"ja": "レコード", "en": "record", "pos": "noun", "sense": "phonograph record", "it": ["disco"]}
+{"ja": "スタイル", "en": "style", "pos": "noun", "sense": "manner of creating, doing, or presenting something, especially a work of architecture or art", "it": ["stile"]}
+{"ja": "様式", "en": "style", "pos": "noun", "sense": "manner of creating, doing, or presenting something, especially a work of architecture or art", "it": ["stile"]}
+{"ja": "滝", "en": "waterfall", "pos": "noun", "sense": "waterfall-like outpouring", "it": ["cascata"]}
+{"ja": "学習", "en": "learning", "pos": "noun", "sense": "action of the verb", "it": ["apprendimento", "insegnamento"]}
+{"ja": "国民", "en": "nation", "pos": "noun", "sense": "community of people", "it": ["nazione"]}
+{"ja": "資産", "en": "property", "pos": "noun", "sense": "piece of real estate", "it": ["proprietà", "possesso", "beni immobili"]}
+{"ja": "関係", "en": "relation", "pos": "noun", "sense": "mathematics: set of ordered tuples, a Boolean function of two or more arguments", "it": ["relazione"]}
+{"ja": "きつい", "en": "tight", "pos": "adj", "sense": "pushed/pulled together", "it": ["aderente", "teso", "stretto"]}
+{"ja": "層", "en": "layer", "pos": "noun", "sense": "single thickness of some material covering a surface", "it": ["strato"]}
+{"ja": "膜", "en": "layer", "pos": "noun", "sense": "single thickness of some material covering a surface", "it": ["strato"]}
+{"ja": "移動", "en": "transfer", "pos": "noun", "sense": "act", "it": ["trasferimento"]}
+{"ja": "層", "en": "sheaf", "pos": "noun", "sense": "mathematical construct", "it": ["fascio"]}
+{"ja": "味", "en": "flavor", "pos": "noun", "sense": "the quality produced by the sensation of taste", "it": ["sapore", "gusto"]}
+{"ja": "勧める", "en": "suggest", "pos": "verb", "sense": "to ask for without demanding", "it": ["proporre", "suggerire"]}
+{"ja": "モデル", "en": "model", "pos": "noun", "sense": "person", "it": ["modello", "modella", "indossatore"]}
+{"ja": "真似", "en": "simulation", "pos": "noun", "sense": "something which simulates", "it": ["simulazione"]}
+{"ja": "守る", "en": "observe", "pos": "verb", "sense": "to follow", "it": ["osservare"]}
+{"ja": "従う", "en": "observe", "pos": "verb", "sense": "to follow", "it": ["osservare"]}
+{"ja": "地方", "en": "region", "pos": "noun", "sense": "an administrative subdivision", "it": ["regione"]}
+{"ja": "県", "en": "region", "pos": "noun", "sense": "an administrative subdivision", "it": ["regione"]}
+{"ja": "守る", "en": "defend", "pos": "verb", "sense": "ward off attacks against", "it": ["difendere", "proteggere"]}
+{"ja": "防ぐ", "en": "defend", "pos": "verb", "sense": "ward off attacks against", "it": ["difendere", "proteggere"]}
+{"ja": "願い", "en": "wish", "pos": "noun", "sense": "desire", "it": ["desiderio", "voglia"]}
+{"ja": "希望", "en": "wish", "pos": "noun", "sense": "desire", "it": ["desiderio", "voglia"]}
+{"ja": "衝突", "en": "wreck", "pos": "noun", "sense": "collision", "it": ["collisione", "disastro"]}
+{"ja": "練習", "en": "practice", "pos": "noun", "sense": "repetition of an activity to improve skill", "it": ["pratica"]}
+{"ja": "業務", "en": "practice", "pos": "noun", "sense": "ongoing pursuit of a craft or profession", "it": ["pratica"]}
+{"ja": "ダンス", "en": "dance", "pos": "noun", "sense": "movements to music", "it": ["ballo", "danza"]}
+{"ja": "踊り", "en": "dance", "pos": "noun", "sense": "movements to music", "it": ["ballo", "danza"]}
+{"ja": "受け取る", "en": "receive", "pos": "verb", "sense": "to take possession of", "it": ["ricevere"]}
+{"ja": "偉い", "en": "superior", "pos": "adj", "sense": "higher in rank or quality", "it": ["superiore", "sovraordinato"]}
+{"ja": "命令", "en": "command", "pos": "noun", "sense": "order", "it": ["comando", "ordine"]}
+{"ja": "横", "en": "lateral", "pos": "adj", "sense": "of or pertaining to the side", "it": ["laterale"]}
+{"ja": "パネル", "en": "panel", "pos": "noun", "sense": "rectangular section of a surface", "it": ["pannello", "sportello", "anta"]}
+{"ja": "犯す", "en": "shag", "pos": "verb", "sense": "to have sex with", "it": ["scopare", "chiavare"]}
+{"ja": "やる", "en": "shag", "pos": "verb", "sense": "to have sex with", "it": ["scopare", "chiavare"]}
+{"ja": "推定", "en": "estimate", "pos": "noun", "sense": "rough calculation or guess", "it": ["stima"]}
+{"ja": "教える", "en": "explain", "pos": "verb", "sense": "to make intelligible", "it": ["spiegare", "chiosare", "illustrare"]}
+{"ja": "頬", "en": "cheek", "pos": "noun", "sense": "part of face", "it": ["guancia", "gota"]}
+{"ja": "相", "en": "aspect", "pos": "noun", "sense": "2. the way something appears", "it": ["aspetto"]}
+{"ja": "始まる", "en": "commence", "pos": "verb", "sense": "begin, start", "it": ["cominciare"]}
+{"ja": "始める", "en": "commence", "pos": "verb", "sense": "begin, start", "it": ["cominciare"]}
+{"ja": "満たす", "en": "satisfy", "pos": "verb", "sense": "to be enough (for)", "it": ["soddisfare", "accontentare", "saziare"]}
+{"ja": "鳴く", "en": "chirp", "pos": "verb", "sense": "birds", "it": ["cinguettare"]}
+{"ja": "集中", "en": "concentration", "pos": "noun", "sense": "act or process of concentrating", "it": ["concentrazione"]}
+{"ja": "濃度", "en": "concentration", "pos": "noun", "sense": "proportion of substance in a mixture", "it": ["concentrazione"]}
+{"ja": "構成", "en": "configuration", "pos": "noun", "sense": "relative positions of a set of things", "it": ["configurazione"]}
+{"ja": "配置", "en": "configuration", "pos": "noun", "sense": "relative positions of a set of things", "it": ["configurazione"]}
+{"ja": "設定", "en": "configuration", "pos": "noun", "sense": "relative positions of a set of things", "it": ["configurazione"]}
+{"ja": "結果", "en": "consequence", "pos": "noun", "sense": "that which follows something on which it depends", "it": ["conseguenza"]}
+{"ja": "栽培", "en": "cultivation", "pos": "noun", "sense": "art or act of cultivating", "it": ["coltura"]}
+{"ja": "議論", "en": "dispute", "pos": "noun", "sense": "1. argument, failure to agree", "it": ["disputa", "lite", "bega"]}
+{"ja": "希望", "en": "expectation", "pos": "noun", "sense": "that which is expected or looked for", "it": ["attese", "aspettativa"]}
+{"ja": "期待", "en": "expectation", "pos": "noun", "sense": "that which is expected or looked for", "it": ["attese", "aspettativa"]}
+{"ja": "かすか", "en": "faint", "pos": "adj", "sense": "lacking distinctness, hardly perceptible", "it": ["incerto", "indistinto", "tenue", "debole"]}
+{"ja": "艦隊", "en": "fleet", "pos": "noun", "sense": "group of vessels or vehicles", "it": ["flotta"]}
+{"ja": "団", "en": "gang", "pos": "noun", "sense": "a company of persons", "it": ["ghenga", "masnada", "orda"]}
+{"ja": "集団", "en": "gang", "pos": "noun", "sense": "a company of persons", "it": ["ghenga", "masnada", "orda"]}
+{"ja": "系", "en": "corollary", "pos": "noun", "sense": "proposition which follows easily", "it": ["corollario"]}
+{"ja": "庭", "en": "court", "pos": "noun", "sense": "enclosed space; a courtyard", "it": ["cortile"]}
+{"ja": "コート", "en": "court", "pos": "noun", "sense": "place for playing the game of tennis and some other ball games", "it": ["campo"]}
+{"ja": "統合", "en": "integration", "pos": "noun", "sense": "process of fitting into a community", "it": ["integrazione"]}
+{"ja": "寒い", "en": "lame", "pos": "adj", "sense": "slang: failing to be cool, funny, interesting or relevant", "it": ["patetico", "stupido"]}
+{"ja": "漏れる", "en": "leak", "pos": "verb", "sense": "(of a container) to allow fluid to escape or enter", "it": ["perdere", "percolare"]}
+{"ja": "笑い", "en": "mirth", "pos": "noun", "sense": "merriment", "it": ["gioia", "allegria"]}
+{"ja": "遊び", "en": "mirth", "pos": "noun", "sense": "merriment", "it": ["gioia", "allegria"]}
+{"ja": "喜び", "en": "mirth", "pos": "noun", "sense": "merriment", "it": ["gioia", "allegria"]}
+{"ja": "神話", "en": "myth", "pos": "noun", "sense": "divine story", "it": ["mito"]}
+{"ja": "自慢", "en": "pride", "pos": "noun", "sense": "quality or state of being proud; inordinate self-esteem; an unreasonable conceit of one's own superiority in talents, beauty, wealth, rank etc.", "it": ["superbia", "orgoglio"]}
+{"ja": "達する", "en": "reach", "pos": "verb", "sense": "to arrive at by effort", "it": ["raggiungere", "avvicinare", "contattare"]}
+{"ja": "最近", "en": "recently", "pos": "adv", "sense": "in the recent past", "it": ["di recente", "recentemente", "ultimamente"]}
+{"ja": "復活", "en": "revival", "pos": "noun", "sense": "renewed interest in religion", "it": ["risveglio", "rinnovamento"]}
+{"ja": "単に", "en": "simply", "pos": "adv", "sense": "in a simple manner", "it": ["semplicemente", "in parole povere"]}
+{"ja": "継ぐ", "en": "succeed", "pos": "verb", "sense": "To follow in order; to come next after; hence, to take the place of", "it": ["succedere"]}
+{"ja": "通う", "en": "commute", "pos": "verb", "sense": "to regularly travel to and from work, school etc.", "it": ["fare il pendolare"]}
+{"ja": "かい", "en": "paddle", "pos": "noun", "sense": "two-handed, single-bladed oar", "it": ["pagaia"]}
+{"ja": "旅行", "en": "trip", "pos": "noun", "sense": "journey", "it": ["viaggio", "gita"]}
+{"ja": "旅", "en": "trip", "pos": "noun", "sense": "journey", "it": ["viaggio", "gita"]}
+{"ja": "先", "en": "tip", "pos": "noun", "sense": "extreme end of something", "it": ["punta", "estremità"]}
+{"ja": "先端", "en": "tip", "pos": "noun", "sense": "extreme end of something", "it": ["punta", "estremità"]}
+{"ja": "地獄", "en": "Hades", "pos": "name", "sense": "hell", "it": ["Ade"]}
+{"ja": "仲間", "en": "partner", "pos": "noun", "sense": "someone who is associated with another in a common activity or interest", "it": ["socio", "socio di affari"]}
+{"ja": "警察", "en": "police", "pos": "noun", "sense": "local or general law enforcement agency", "it": ["polizia", "forza pubblica"]}
+{"ja": "チャンネル", "en": "channel", "pos": "noun", "sense": "broadcasting: specific radio frequency or band of frequencies", "it": ["canale"]}
+{"ja": "夕方", "en": "evening", "pos": "noun", "sense": "time of day between the approximate time of midwinter dusk and midnight", "it": ["sera"]}
+{"ja": "夜", "en": "evening", "pos": "noun", "sense": "time of day between the approximate time of midwinter dusk and midnight", "it": ["sera"]}
+{"ja": "晩", "en": "evening", "pos": "noun", "sense": "time of day between the approximate time of midwinter dusk and midnight", "it": ["sera"]}
+{"ja": "失敗", "en": "failure", "pos": "noun", "sense": "state or condition opposite of success", "it": ["fallimento", "insuccesso", "avaria", "fiasco"]}
+{"ja": "フード", "en": "hood", "pos": "noun", "sense": "covering for the head attached to a larger garment such as a jacket or cloak", "it": ["cappuccio"]}
+{"ja": "寿司", "en": "sushi", "pos": "noun", "sense": "Japanese dish", "it": ["sushi"]}
+{"ja": "すし", "en": "sushi", "pos": "noun", "sense": "Japanese dish", "it": ["sushi"]}
+{"ja": "じゃ", "en": "cheerio", "pos": "intj", "sense": "translations to be checked: exclamation used when greeting as well as when parting", "it": ["ciao"]}
+{"ja": "バイ", "en": "cheerio", "pos": "intj", "sense": "translations to be checked: exclamation used when greeting as well as when parting", "it": ["ciao"]}
+{"ja": "矛盾", "en": "paradox", "pos": "noun", "sense": "apparent contradiction which is nonetheless true", "it": ["paradosso"]}
+{"ja": "移す", "en": "remove", "pos": "verb", "sense": "to take away", "it": ["rimuovere", "asportare", "levare", "togliere", "portare via", "estirpare", "eradicare", "allontanare"]}
+{"ja": "除く", "en": "remove", "pos": "verb", "sense": "to take away", "it": ["rimuovere", "asportare", "levare", "togliere", "portare via", "estirpare", "eradicare", "allontanare"]}
+{"ja": "タイトル", "en": "title", "pos": "noun", "sense": "name of a book, etc", "it": ["titolo"]}
+{"ja": "柱", "en": "post", "pos": "noun", "sense": "long dowel or plank protruding from the ground", "it": ["palo", "pilastro"]}
+{"ja": "郵便", "en": "post", "pos": "noun", "sense": "method of delivering mail", "it": ["posta"]}
+{"ja": "運動", "en": "exercise", "pos": "noun", "sense": "physical activity intended to improve strength and fitness", "it": ["esercizio"]}
+{"ja": "体操", "en": "exercise", "pos": "noun", "sense": "physical activity intended to improve strength and fitness", "it": ["esercizio"]}
+{"ja": "体育", "en": "exercise", "pos": "noun", "sense": "physical activity intended to improve strength and fitness", "it": ["esercizio"]}
+{"ja": "あれ", "en": "thingy", "pos": "noun", "sense": "a thing", "it": ["coso", "qualcosa", "robo"]}
+{"ja": "やつ", "en": "thingy", "pos": "noun", "sense": "a thing", "it": ["coso", "qualcosa", "robo"]}
+{"ja": "不況", "en": "depression", "pos": "noun", "sense": "economics: period of major economic contraction", "it": ["depressione"]}
+{"ja": "画面", "en": "screen", "pos": "noun", "sense": "viewing area of electronic output device", "it": ["schermo"]}
+{"ja": "仕事", "en": "task", "pos": "noun", "sense": "piece of work done as part of one’s duties", "it": ["compito", "attività"]}
+{"ja": "課題", "en": "task", "pos": "noun", "sense": "piece of work done as part of one’s duties", "it": ["compito", "attività"]}
+{"ja": "地区", "en": "district", "pos": "noun", "sense": "administrative division", "it": ["distretto", "municipio"]}
+{"ja": "区", "en": "district", "pos": "noun", "sense": "administrative division", "it": ["distretto", "municipio"]}
+{"ja": "せい", "en": "fault", "pos": "noun", "sense": "mistake or error", "it": ["colpa"]}
+{"ja": "容量", "en": "capacity", "pos": "noun", "sense": "the ability to hold, receive, or absorb", "it": ["tenuta", "resistenza", "capacità", "capienza"]}
+{"ja": "機構", "en": "institution", "pos": "noun", "sense": "established organisation", "it": ["istituzione"]}
+{"ja": "機関", "en": "institution", "pos": "noun", "sense": "established organisation", "it": ["istituzione"]}
+{"ja": "違反", "en": "violation", "pos": "noun", "sense": "act or instance of violating", "it": ["violazione"]}
+{"ja": "店員", "en": "clerk", "pos": "noun", "sense": "one working with records etc.", "it": ["impiegato", "impiegata"]}
+{"ja": "提案", "en": "proposition", "pos": "noun", "sense": "idea or plan offered", "it": ["proposizione"]}
+{"ja": "譲る", "en": "yield", "pos": "verb", "sense": "to give way", "it": ["cedere", "dare la precedenza"]}
+{"ja": "譲る", "en": "yield", "pos": "verb", "sense": "to give as required", "it": ["cedere", "arrendersi", "arrendere"]}
+{"ja": "収穫", "en": "yield", "pos": "noun", "sense": "quantity of something produced", "it": ["raccolto", "produzione"]}
+{"ja": "利益", "en": "yield", "pos": "noun", "sense": "quantity of something produced", "it": ["raccolto", "produzione"]}
+{"ja": "切れ", "en": "strip", "pos": "noun", "sense": "long, thin piece of land or material", "it": ["lista", "striscia", "listello", "reggetta"]}
+{"ja": "許可", "en": "permit", "pos": "noun", "sense": "an artifact or document rendering something allowed or legal", "it": ["permesso", "autorizzazione"]}
+{"ja": "認可", "en": "permit", "pos": "noun", "sense": "an artifact or document rendering something allowed or legal", "it": ["permesso", "autorizzazione"]}
+{"ja": "局", "en": "department", "pos": "noun", "sense": "subdivision of organization", "it": ["dipartimento", "facoltà", "reparto"]}
+{"ja": "部門", "en": "department", "pos": "noun", "sense": "subdivision of organization", "it": ["dipartimento", "facoltà", "reparto"]}
+{"ja": "発する", "en": "utter", "pos": "verb", "sense": "(''transitive'') to produce (a cry, speech, or other sounds) with the voice", "it": ["articolare", "biascicare", "borbottare", "dire", "emettere", "esalare", "proferire", "pronunciare", "tirare"]}
+{"ja": "述べる", "en": "utter", "pos": "verb", "sense": "(''transitive'') to produce (a cry, speech, or other sounds) with the voice", "it": ["articolare", "biascicare", "borbottare", "dire", "emettere", "esalare", "proferire", "pronunciare", "tirare"]}
+{"ja": "塔", "en": "pagoda", "pos": "noun", "sense": "a tiered tower with multiple eaves", "it": ["pagoda"]}
+{"ja": "アレルギー", "en": "allergy", "pos": "noun", "sense": "disorder of the immune system", "it": ["allergia"]}
+{"ja": "内閣", "en": "cabinet", "pos": "noun", "sense": "group of ministers", "it": ["gabinetto", "consiglio dei ministri"]}
+{"ja": "療法", "en": "therapy", "pos": "noun", "sense": "treatment of disease", "it": ["terapia"]}
+{"ja": "治療", "en": "therapy", "pos": "noun", "sense": "treatment of disease", "it": ["terapia"]}
+{"ja": "明かり", "en": "lamp", "pos": "noun", "sense": "device producing light", "it": ["lampada", "lampadina"]}
+{"ja": "灯", "en": "lamp", "pos": "noun", "sense": "device producing light", "it": ["lampada", "lampadina"]}
+{"ja": "明かり", "en": "lamp", "pos": "noun", "sense": "oil device producing light", "it": ["lampada"]}
+{"ja": "浄化", "en": "catharsis", "pos": "noun", "sense": "drama: release of emotional tension", "it": ["catarsi"]}
+{"ja": "宇宙", "en": "cosmos", "pos": "noun", "sense": "universe regarded as a system with harmony and order", "it": ["cosmo"]}
+{"ja": "予防", "en": "prophylaxis", "pos": "noun", "sense": "prevention of, or protective treatment for disease", "it": ["profilassi"]}
+{"ja": "溶ける", "en": "dissolve", "pos": "verb", "sense": "intransitive: to be disintegrated into a solution by immersion", "it": ["dissolversi"]}
+{"ja": "弱い", "en": "vulnerable", "pos": "adj", "sense": "exposed to attack", "it": ["vulnerabile"]}
+{"ja": "胡麻", "en": "sesame", "pos": "noun", "sense": "plant", "it": ["sesamo"]}
+{"ja": "表", "en": "heads", "pos": "noun", "sense": "side of coin", "it": ["testa"]}
+{"ja": "責任", "en": "responsibility", "pos": "noun", "sense": "the state of being responsible", "it": ["responsabilità"]}
+{"ja": "責任", "en": "responsibility", "pos": "noun", "sense": "a duty, obligation or liability for which someone is responsible", "it": ["responsabilità"]}
+{"ja": "エッチ", "en": "dissolute", "pos": "adj", "sense": "dissolute", "it": ["dissoluto"]}
+{"ja": "版", "en": "edition", "pos": "noun", "sense": "literary work", "it": ["edizione"]}
+{"ja": "運ぶ", "en": "convey", "pos": "verb", "sense": "to carry", "it": ["trasportare"]}
+{"ja": "指導", "en": "orientation", "pos": "noun", "sense": "introduction to a new environment", "it": ["orientamento"]}
+{"ja": "人気", "en": "popularity", "pos": "noun", "sense": "the quality or state of being popular", "it": ["popolarità"]}
+{"ja": "親切", "en": "kindness", "pos": "noun", "sense": "being kind", "it": ["bontà", "gentilezza", "cortesia", "garbo"]}
+{"ja": "取り戻す", "en": "restore", "pos": "verb", "sense": "to bring back to a previous condition or state", "it": ["riportare", "rimettere", "ristabilire"]}
+{"ja": "例外", "en": "exception", "pos": "noun", "sense": "that which is excepted or taken out from others", "it": ["eccezione"]}
+{"ja": "記す", "en": "write down", "pos": "verb", "sense": "to set something down in writing", "it": ["sottoscrivere", "annotare"]}
+{"ja": "不快", "en": "malaise", "pos": "noun", "sense": "bodily feeling", "it": ["malessere"]}
+{"ja": "提案", "en": "proposal", "pos": "noun", "sense": "that which is proposed", "it": ["proposta"]}
+{"ja": "最小", "en": "minimal", "pos": "adj", "sense": "the smallest possible amount, quantity, or degree", "it": ["minimo", "minimale"]}
+{"ja": "最低", "en": "minimal", "pos": "adj", "sense": "the smallest possible amount, quantity, or degree", "it": ["minimo", "minimale"]}
+{"ja": "あそび", "en": "recess", "pos": "noun", "sense": "depressed, hollow, or indented space", "it": ["incavo"]}
+{"ja": "休業", "en": "recess", "pos": "noun", "sense": "temporary stoppage of an activity — see also break, pause", "it": ["ferie", "pausa"]}
+{"ja": "休暇", "en": "recess", "pos": "noun", "sense": "temporary stoppage of an activity — see also break, pause", "it": ["ferie", "pausa"]}
+{"ja": "画像", "en": "portrait", "pos": "noun", "sense": "painting of a person", "it": ["ritratto"]}
+{"ja": "気付く", "en": "realize", "pos": "verb", "sense": "(''transitive'') to become aware of or understand (a fact or situation) ", "it": ["accorgersi", "rendersi conto"]}
+{"ja": "会話", "en": "discourse", "pos": "noun", "sense": "verbal exchange or conversation", "it": ["discussione"]}
+{"ja": "対話", "en": "discourse", "pos": "noun", "sense": "verbal exchange or conversation", "it": ["discussione"]}
+{"ja": "会談", "en": "discourse", "pos": "noun", "sense": "verbal exchange or conversation", "it": ["discussione"]}
+{"ja": "ほる", "en": "delve", "pos": "verb", "sense": "to dig in the ground", "it": ["scavare"]}
+{"ja": "関節", "en": "articulation", "pos": "noun", "sense": "joint or collection of joints", "it": ["articolazione"]}
+{"ja": "効率", "en": "efficiency", "pos": "noun", "sense": "extent to which a resource is used for the intended purpose", "it": ["efficienza"]}
+{"ja": "神", "en": "God", "pos": "name", "sense": "single deity of monotheism", "it": ["Dio"]}
+{"ja": "私", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "わたくし", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "こちら", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "内", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "僕", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "俺", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "我", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "あたい", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "自分", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "うち", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "わし", "en": "I", "pos": "pron", "sense": "personal pronoun", "it": ["io"]}
+{"ja": "御前", "en": "Lady", "pos": "noun", "sense": "aristocratic title for a woman", "it": ["Signora"]}
+{"ja": "姫", "en": "Lady", "pos": "noun", "sense": "aristocratic title for a woman", "it": ["Signora"]}
+{"ja": "割れる", "en": "divisible", "pos": "adj", "sense": "capable of being divided", "it": ["divisibile"]}
+{"ja": "大根", "en": "radish", "pos": "noun", "sense": "plant Raphanus sativus var. sativus", "it": ["ravanello"]}
+{"ja": "喫煙", "en": "smoking", "pos": "noun", "sense": "smoking of tobacco", "it": ["fumare", "tabagismo"]}
+{"ja": "職人", "en": "craftsman", "pos": "noun", "sense": "male artisan", "it": ["artefice", "artigiano"]}
+{"ja": "微妙", "en": "subtlety", "pos": "noun", "sense": "quality or act of being subtle", "it": ["sottigliezza"]}
+{"ja": "溢れる", "en": "overflow", "pos": "verb", "sense": "(transitive) to fill beyond the limits of", "it": ["traboccare", "ridondare", "sommergere"]}
+{"ja": "大豆", "en": "soybean", "pos": "noun", "sense": "plant", "it": ["soia"]}
+{"ja": "セット", "en": "ensemble", "pos": "noun", "sense": "group of separate things that contribute to a coordinated whole", "it": ["insieme"]}
+{"ja": "花火", "en": "fireworks", "pos": "noun", "sense": "plural of firework", "it": ["fuochi d'artificio"]}
+{"ja": "別れる", "en": "break up", "pos": "verb", "sense": "to end a relationship", "it": ["rompere", "terminare", "lasciarsi", "separarsi"]}
+{"ja": "広げる", "en": "magnify", "pos": "verb", "sense": "to make larger", "it": ["ingrandire", "amplificare", "ingigantire"]}
+{"ja": "回収", "en": "recovery", "pos": "noun", "sense": "act or process of regaining or repossession of something lost", "it": ["recupero"]}
+{"ja": "じっくり", "en": "carefully", "pos": "adv", "sense": "in a careful manner", "it": ["minuziosamente", "accuratamente", "meticolosamente", "puntigliosamente", "attentamente"]}
+{"ja": "たまたま", "en": "incidentally", "pos": "adv", "sense": "in an incidental manner", "it": ["incidentalmente"]}
+{"ja": "偶然", "en": "incidentally", "pos": "adv", "sense": "in an incidental manner", "it": ["incidentalmente"]}
+{"ja": "信号", "en": "traffic light", "pos": "noun", "sense": "signalling device", "it": ["semaforo"]}
+{"ja": "孤独", "en": "loneliness", "pos": "noun", "sense": "condition of being lonely", "it": ["solitudine"]}
+{"ja": "検察", "en": "prosecutor", "pos": "noun", "sense": "a person instituting criminal prosecution", "it": ["prosecutore", "procuratore"]}
+{"ja": "廃止", "en": "desuetude", "pos": "noun", "sense": "state when something is no longer observed nor practised; an instance of this — see also disuse, obsolescence", "it": ["desuetudine", "disuso"]}
+{"ja": "食堂", "en": "canteen", "pos": "noun", "sense": "small cafeteria or snack bar", "it": ["mensa", "caffetteria"]}
+{"ja": "大丈夫", "en": "no problem", "pos": "intj", "sense": "it does not pose a problem", "it": ["nessun problema", "non c'è problema", "ci mancherebbe altro"]}
+{"ja": "高校", "en": "secondary school", "pos": "noun", "sense": "school", "it": ["liceo (lyceum)", "ginnasio", "liceo classico", "liceo scientifico", "liceo linguistico", "liceo artistico (art lyceum)", "scuola secondaria", "scuola superiore"]}
+{"ja": "調べる", "en": "find out", "pos": "verb", "sense": "to discover", "it": ["scoprire"]}
+{"ja": "分かる", "en": "find out", "pos": "verb", "sense": "to discover", "it": ["scoprire"]}
+{"ja": "家事", "en": "housekeeping", "pos": "noun", "sense": "chores of maintaining a house as a residence", "it": ["lavoro di casa"]}
+{"ja": "おば", "en": "maternal aunt", "pos": "noun", "sense": "one's mother's sister", "it": ["zia"]}
+{"ja": "ほとんど", "en": "more or less", "pos": "adv", "sense": "almost", "it": ["quasi"]}
+{"ja": "付ける", "en": "switch on", "pos": "verb", "sense": "to turn a switch to the \"on\" position", "it": ["accendere"]}
+{"ja": "移植", "en": "transplantation", "pos": "noun", "sense": "A surgical operation", "it": ["trapianto", "trapiantazione"]}
+{"ja": "看板", "en": "billboard", "pos": "noun", "sense": "large advertisement along side of highway", "it": ["cartellone"]}
+{"ja": "商品", "en": "merch", "pos": "noun", "sense": "goods which are or were offered or intended for sale", "it": ["articolo promozionale"]}
+{"ja": "駄目", "en": "no", "pos": "det", "sense": "used to show an activity is forbidden", "it": ["non", "vietato", "divieto di"]}
+{"ja": "いいえ", "en": "no", "pos": "particle", "sense": "used to show disagreement or negation", "it": ["no"]}
+{"ja": "いえ", "en": "no", "pos": "particle", "sense": "used to show disagreement or negation", "it": ["no"]}
+{"ja": "ううん", "en": "no", "pos": "particle", "sense": "used to show disagreement or negation", "it": ["no"]}
+{"ja": "違う", "en": "no", "pos": "particle", "sense": "used to show disagreement or negation", "it": ["no"]}
+{"ja": "いや", "en": "no", "pos": "particle", "sense": "used to show disagreement or negation", "it": ["no"]}
+{"ja": "平日", "en": "working day", "pos": "noun", "sense": "day of a week in which work is done", "it": ["giorno lavorativo"]}
+{"ja": "桜", "en": "cherry blossom", "pos": "noun", "sense": "blossom of the cherry tree", "it": ["fiore di ciliegio"]}
+{"ja": "大根", "en": "daikon", "pos": "noun", "sense": "large white radish", "it": ["daikon", "ravanello cinese", "ravanello giapponese", "ravanello invernale"]}
+{"ja": "サイン", "en": "astrological sign", "pos": "noun", "sense": "sign that is used as the basis of astrology", "it": ["segno", "segno zodiacale"]}
+{"ja": "首都", "en": "capital city", "pos": "noun", "sense": "city designated as seat of government", "it": ["capitale", "capoluogo"]}
+{"ja": "都", "en": "capital city", "pos": "noun", "sense": "city designated as seat of government", "it": ["capitale", "capoluogo"]}
+{"ja": "両", "en": "tael", "pos": "noun", "sense": "any of various related East Asian units of weight", "it": ["tael"]}
+{"ja": "脂肪", "en": "fat", "pos": "noun", "sense": "specialized animal tissue", "it": ["grasso"]}
+{"ja": "水", "en": "water", "pos": "noun", "sense": "inorganic compound H₂O", "it": ["acqua"]}
