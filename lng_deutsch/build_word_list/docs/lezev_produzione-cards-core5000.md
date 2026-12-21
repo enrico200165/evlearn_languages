@@ -87,6 +87,25 @@ Dall'insieme sono state ottenute 167.314 coppie tedesco-italiano, descritte più
 
 **edge-tts** (https://github.com/rany2/edge-tts), libreria Python che usa il servizio di sintesi vocale del browser Microsoft Edge; voce `de-DE-KatjaNeural`. È gratuita e non richiede account, ma è un uso non ufficiale di un servizio di terzi: non ci sono garanzie di continuità, e le condizioni d'uso per la ridistribuzione dell'audio non sono state verificate. L'audio è quindi adatto all'uso personale; per una distribuzione pubblica delle carte va riesaminata la questione.
 
+### File non tracciati in git e dove procurarseli
+
+Questi file servono a produrre le carte ma non sono nel repository, perché grandi o rigenerabili. Per ciascuno: origine, indirizzo di scarico, script che lo produce.
+
+File scaricati (input esterni):  
+- `kaikki.org-dictionary-Deutsch.jsonl` (3,4 GB), Wiktionary tedesco: https://kaikki.org/dewiktionary/Deutsch/kaikki.org-dictionary-Deutsch.jsonl  
+- `deu_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/deu/deu_sentences.tsv.bz2  
+- `ita_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/ita/ita_sentences.tsv.bz2  
+- `eng_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2  
+- `links.tar.bz2`: https://downloads.tatoeba.org/exports/links.tar.bz2  
+
+File derivati non tracciati, rigenerabili:  
+- `lng_deutsch/data/wiktionary_core5000.jsonl` (66 MB): prodotto da `extract_wiktionary.py` a partire dal file kaikki.org sopra;  
+- `lng_deutsch/data/anki_out/` (circa 1,7 GB): pacchetti `.apkg` e audio, prodotti da `make_anki_notes.py`; l'audio viene dal servizio descritto in "Audio".  
+
+Il file derivato `lng_deutsch/data/tatoeba_de_it.tsv` (12 MB, prodotto da `prepare_tatoeba.py` a partire dai quattro file Tatoeba sopra) è invece nel repository.  
+
+La lista di frequenza di terzi è nel repository; la pagina del progetto è https://github.com/fercho111/5000-wordlist-de e, secondo la sua descrizione, i dati derivano dal Routledge Frequency Dictionary (non verificato oltre la descrizione).
+
 ### Dati presenti nel repository e non usati
 
 `lng_deutsch/data/leipzig/` (corpus di notizie dell'Università di Lipsia), `lng_deutsch/data/UT_data/` e `lng_deutsch/data/core_1000_tedesco.md` esistevano prima di questo lavoro e non sono stati usati. Lo stesso vale per `de_wordlist_from_text.py` e `build_de.md`, già presenti nella cartella degli script.

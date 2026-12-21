@@ -81,6 +81,23 @@ Tatoeba (`https://tatoeba.org/it/downloads`, CC BY 2.0 FR): frasi giapponesi, it
 
 `edge-tts` (`https://github.com/rany2/edge-tts`), che usa le voci neurali del servizio di sintesi di Microsoft Edge. Voce: `ja-JP-NanamiNeural`. Il servizio non è documentato come API pubblica: è gratuito ma senza garanzia di continuità né di licenza di ridistribuzione.
 
+### File non tracciati in git e dove procurarseli
+
+Input esterni da scaricare (nessuno è nel repository):  
+- BCCWJ, lista di frequenza delle short unit: pagina https://clrd.ninjal.ac.jp/bccwj/en/freq-list.html, DOI https://doi.org/10.15084/00003218, file `BCCWJ_frequencylist_suw_ver1_0.zip` da https://repository.ninjal.ac.jp/record/3234/files/BCCWJ_frequencylist_suw_ver1_0.zip (dentro lo zip c'è il TSV);  
+- JMdict: http://ftp.edrdg.org/pub/Nihongo/JMdict.gz  
+- Wiktionary inglese (3,4 GB): https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl  
+- `jpn_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences.tsv.bz2  
+- `ita_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/ita/ita_sentences.tsv.bz2  
+- `eng_sentences.tsv.bz2`: https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2  
+- `links.tar.bz2`: https://downloads.tatoeba.org/exports/links.tar.bz2  
+- `jpn_indices.tar.bz2`: https://downloads.tatoeba.org/exports/jpn_indices.tar.bz2  
+- pesi del modello di traduzione, scaricati da Hugging Face alla prima esecuzione: https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-it  
+
+Non tracciati e rigenerabili: la cartella `lng_japanese/data/anki_out_ja/` (circa 670 MB, pacchetti `.apkg` più audio, prodotta da `make_anki_notes_ja.py`).
+
+I cinque file derivati `core_5000_ja.csv`, `jmdict_core5000_ja.jsonl`, `wiktionary_ja_it.jsonl`, `glosses_en_it.jsonl` e `tatoeba_ja_it.tsv` sono invece nel repository, perché piccoli (circa 10 MB in tutto), e si rigenerano con gli script di "Come rieseguire il lavoro".
+
 ## Script creati
 
 Tutti in `lng_japanese/build_word_list/src/python/`. I programmi a più file stanno nella propria cartella con lo script di avvio.
