@@ -1,5 +1,5 @@
 
-
+*.apkg
 
  
 # escludi dati 
@@ -113,3 +113,4 @@ date.txt
 lng_deutsch/data/anki_out/
 lng_japanese/data/anki_out_ja/
 lng_deutsch/data/wiktionary_core5000.jsonl
+lng_russian/data/anki_out_ru/
